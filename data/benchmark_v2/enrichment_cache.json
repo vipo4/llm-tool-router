@@ -1,0 +1,2784 @@
+{
+  "get_current_weather": {
+    "when_to_use": "Use this tool to retrieve the current weather conditions for a specific city, optionally specifying the temperature unit and state abbreviation.",
+    "examples_en": [
+      "What is the weather like in New York right now?",
+      "Check the current temperature in London in Celsius.",
+      "Get me the weather report for Miami, FL in Fahrenheit."
+    ],
+    "examples_ru": [
+      "Какая сейчас погода в Москве?",
+      "Узнай текущую температуру в Берлине в градусах Цельсия.",
+      "Какая погода сейчас в Париже?"
+    ]
+  },
+  "fetch_weather_data": {
+    "when_to_use": "Use this tool to retrieve detailed weather forecast information for a specific geographic location defined by latitude and longitude, allowing customization of temperature units and language.",
+    "examples_en": [
+      "What is the weather forecast for New York City?",
+      "Get me the current weather conditions in Berlin with temperatures in Celsius.",
+      "Check the weather forecast for Tokyo using imperial units."
+    ],
+    "examples_ru": [
+      "Какой прогноз погоды в Москве?",
+      "Узнай погоду в Париже с температурой в градусах Цельсия.",
+      "Какая погода сейчас в Лондоне?"
+    ]
+  },
+  "get_current_weather__v2": {
+    "when_to_use": "Use this tool to retrieve current weather conditions for a specific city and state or location, allowing the user to specify the temperature unit.",
+    "examples_en": [
+      "What is the current weather in New York, NY?",
+      "Check the temperature in San Francisco, CA in celsius.",
+      "Get me the weather report for London, UK in fahrenheit."
+    ],
+    "examples_ru": [
+      "Какая сейчас погода в Нью-Йорке, NY?",
+      "Узнай температуру в Сан-Франциско, CA в градусах Цельсия.",
+      "Какая погода в Лондоне, UK сейчас?"
+    ]
+  },
+  "requests_get": {
+    "when_to_use": "Use this tool to retrieve network telemetry data, such as interface information or flow rules, by sending a GET request to a specific API endpoint with optional query parameters.",
+    "examples_en": [
+      "Fetch the current interface statistics for the Cisco NIR device.",
+      "Retrieve flow rule configurations from the telemetry API.",
+      "Get detailed interface info using the specified IP address and API path."
+    ],
+    "examples_ru": [
+      "Получить текущую статистику интерфейсов для устройства Cisco NIR.",
+      "Извлечь конфигурации правил потока из API телеметрии.",
+      "Получить подробную информацию об интерфейсе, используя указанный IP-адрес и путь API."
+    ]
+  },
+  "play_spotify_song": {
+    "when_to_use": "Use this tool to search for and play a specific song on Spotify by providing the track and artist names, with optional settings for shuffle mode and volume level.",
+    "examples_en": [
+      "Play Doxy by Miles Davis on Spotify.",
+      "I want to listen to Bohemian Rhapsody by Queen, please shuffle the results.",
+      "Start playing Imagine Dragons' Believer at 50% volume."
+    ],
+    "examples_ru": [
+      "Включи песню Doxy исполнителя Miles Davis на Spotify.",
+      "Заиграй Bohemian Rhapsody группы Queen в случайном порядке.",
+      "Поставь на воспроизведение Believer от Imagine Dragons на громкости 50%."
+    ]
+  },
+  "reschedule_event": {
+    "when_to_use": "Use this tool to change the scheduled date and time of an existing event to a new specific moment in time.",
+    "examples_en": [
+      "Move my meeting with Sarah to next Tuesday at 2 PM.",
+      "Reschedule the project deadline to April 15th at 1:45 PM UTC.",
+      "Change the appointment time to 2023-04-15T13:45:00Z."
+    ],
+    "examples_ru": [
+      "Перенеси встречу с Сарой на следующий вторник в 14:00.",
+      "Измени дату дедлайна проекта на 15 апреля в 13:45 по UTC.",
+      "Перенеси встречу на 2023-04-15T13:45:00Z."
+    ]
+  },
+  "cmd_controller_execute": {
+    "when_to_use": "Use this tool to execute Windows command-line instructions or batch scripts via os.system, particularly when multiple commands need to be chained with '&&' or when running complex logic stored in a .bat file.",
+    "examples_en": [
+      "Run a ping test on google.com and then display the current directory contents.",
+      "Execute the batch script located at C:\\Scripts\\backup.bat to perform a system backup.",
+      "List all running processes and then check the disk space usage on the C drive."
+    ],
+    "examples_ru": [
+      "Запустите тест ping для google.com, а затем выведите содержимое текущей директории.",
+      "Выполните пакетный скрипт, находящийся по адресу C:\\Scripts\\backup.bat, для создания резервной копии системы.",
+      "Выведите список всех запущенных процессов и проверьте использование дискового пространства на диске C."
+    ]
+  },
+  "sitefinity_create_contentitem": {
+    "when_to_use": "Use this tool to create a new content item in Sitefinity CMS, such as a news item, blog post, or event, including optional SEO metadata like meta title and description.",
+    "examples_en": [
+      "Create a new blog post titled 'Summer Sale' with the description 'Check out our amazing discounts this season.'",
+      "I need to add a news item about the company's annual meeting with the title 'Annual Meeting 2024' and content 'Details about the upcoming event.'",
+      "Please create an event called 'Tech Conference' with a meta description 'Join us for the latest in technology.'"
+    ],
+    "examples_ru": [
+      "Создайте новую новость с заголовком 'Открытие нового офиса' и описанием 'Мы рады сообщить об открытии.'",
+      "Добавьте запись в блог под названием 'Советы по SEO' с текстом 'Как улучшить видимость сайта.'",
+      "Создайте событие 'Вебинар по маркетингу' с мета-описанием 'Узнайте о трендах маркетинга.'"
+    ]
+  },
+  "ThinQ_Connect": {
+    "when_to_use": "Use this tool to send a single control command to a smart home appliance, such as turning it on, off, or adjusting a specific setting, ensuring only one value is passed per request.",
+    "examples_en": [
+      "Turn on the living room air conditioner.",
+      "Set the washing machine to the quick wash cycle.",
+      "Switch off the bedroom light."
+    ],
+    "examples_ru": [
+      "Включи кондиционер в гостиной.",
+      "Установи стиральную машину на режим быстрой стирки.",
+      "Выключи свет в спальне."
+    ]
+  },
+  "telemetry_flowrules_interfaceInfo_get": {
+    "when_to_use": "Use this tool to retrieve specific telemetry data such as status, statistics, or errors for a particular network interface type within a defined fabric, node, and pod.",
+    "examples_en": [
+      "Get the current status and error counts for all ethernet interfaces in the core-fabric on node 101, pod 5.",
+      "I need the interface statistics for loopback interfaces on node 202 in the datacenter-fabric.",
+      "Retrieve detailed information about svi interfaces, including their status and error rates, for pod 3 on node 105."
+    ],
+    "examples_ru": [
+      "Получить статистику и ошибки для всех ethernet-интерфейсов в fabric core-fabric на узле 101, под 5.",
+      "Мне нужна информация о статусе и ошибках для интерфейсов типа loopback на узле 202 в fabric datacenter-fabric.",
+      "Извлечь данные телеметрии для интерфейсов svi, включая их статус и количество ошибок, для пода 3 на узле 105."
+    ]
+  },
+  "text_to_speech_convert": {
+    "when_to_use": "Use this tool to generate spoken audio from written text, allowing customization of language, voice gender, output format, and speech speed.",
+    "examples_en": [
+      "Please read this paragraph aloud for me.",
+      "Convert the following sentence into an MP3 file with a female voice speaking in French.",
+      "I need a WAV audio clip of this text spoken at double speed in German."
+    ],
+    "examples_ru": [
+      "Прочитай этот текст вслух.",
+      "Преобразуй этот фрагмент в аудиофайл в формате WAV с мужским голосом на английском языке.",
+      "Сгенерируй речь из этого предложения на итальянском языке с нормальной скоростью."
+    ]
+  },
+  "todo": {
+    "when_to_use": "Use this tool to manage a personal task list by adding new items, removing existing ones, or marking tasks as finished.",
+    "examples_en": [
+      "Add 'buy groceries' to my to-do list",
+      "Mark the task 'finish report' as completed",
+      "Delete the item 'call dentist' from my list"
+    ],
+    "examples_ru": [
+      "Добавь задачу 'купить молоко' в мой список дел",
+      "Отметь задачу 'сдать отчет' как выполненную",
+      "Удали задачу 'позвонить врачу' из списка"
+    ]
+  },
+  "get_service_providers": {
+    "when_to_use": "Use this tool to find available service providers for specific tasks like cleaning or ironing by filtering based on location, date range, minimum rating, and availability constraints.",
+    "examples_en": [
+      "Find me a highly rated cleaner in Bangkok who is available next week.",
+      "I need an ironing service in Chiang Mai with a rating of at least 4.5.",
+      "Show me extensive cleaning providers in Chonburi who do not have late check-in records."
+    ],
+    "examples_ru": [
+      "Найди мне клинера в Бангкоке с высоким рейтингом, доступного на следующей неделе.",
+      "Мне нужна услуга глажки в Чиангмае с рейтингом не ниже 4.5.",
+      "Покажи мне специалистов по генеральной уборке в Чонбури, у которых нет задержек при заселении."
+    ]
+  },
+  "record": {
+    "when_to_use": "Use this tool to batch-classify a set of user queries into specific banking intents such as balance inquiries, transaction history, ATM location, account linking, or routing numbers, or mark them as out of scope.",
+    "examples_en": [
+      "I need to check my current account balance and see my recent deposits.",
+      "Please find the nearest ATM for me and also tell me my available funds.",
+      "I want to link my savings account and view my transaction history for last month."
+    ],
+    "examples_ru": [
+      "Мне нужно узнать баланс моего счета и посмотреть последние транзакции.",
+      "Найди ближайший банкомат и скажи, сколько у меня доступно средств.",
+      "Я хочу привязать свой сберегательный счет и просмотреть историю операций за прошлый месяц."
+    ]
+  },
+  "book_flight__v2": {
+    "when_to_use": "Use this tool to book a flight when the user provides specific details for departure location, date, and time.",
+    "examples_en": [
+      "I need to book a flight from JFK on March 15, 2024, departing at 18:45.",
+      "Please reserve a seat for me leaving from LAX on 20/04/2024 at 09:30.",
+      "Book a flight for me departing from SFO on 16/03/2024 at 14:00."
+    ],
+    "examples_ru": [
+      "Забронируйте мне рейс из JFK 15 марта 2024 года в 18:45.",
+      "Пожалуйста, забронируйте билет, вылетающий из LAX 20 апреля 2024 года в 09:30.",
+      "Забронируйте рейс из SFO 16 марта 2024 года в 14:00."
+    ]
+  },
+  "send_email": {
+    "when_to_use": "Use this tool to send an email to a specific recipient with a subject and body, optionally including CC, BCC recipients, and file attachments.",
+    "examples_en": [
+      "Send an email to john@example.com with the subject 'Meeting Update' and the body 'See you at 3 PM'.",
+      "I need to email the team at hr@company.com, cc my manager at boss@company.com, and attach the report.pdf file.",
+      "Please send a message to support@service.com with the subject 'Login Issue' and include the screenshot.png as an attachment."
+    ],
+    "examples_ru": [
+      "Отправь письмо на адрес client@business.com с темой 'Контракт' и текстом 'Проверьте вложение'.",
+      "Напиши на support@help.ru, поставь в копию manager@help.ru и приложи файл invoice.pdf.",
+      "Отправь сообщение на адрес user@test.com с темой 'Вопрос' и телом 'Жду ответа'."
+    ]
+  },
+  "ThinQ_Connect__v2": {
+    "when_to_use": "Use this tool to send control commands to LG ThinQ smart appliances, such as adjusting the mode or target settings for devices like air conditioners.",
+    "examples_en": [
+      "Turn on the living room air conditioner and set it to cooling mode at 22 degrees.",
+      "Switch the LG smart AC to fan-only mode.",
+      "Set the bedroom air conditioner to sleep mode with a temperature of 24 degrees."
+    ],
+    "examples_ru": [
+      "Включи кондиционер в гостиной и установи режим охлаждения на 22 градуса.",
+      "Переключи умный кондиционер LG в режим вентиляции.",
+      "Установи для кондиционера в спальне режим сна с температурой 24 градуса."
+    ]
+  },
+  "book_flight": {
+    "when_to_use": "Use this tool to book a flight ticket when the user provides a specific departure location and departure time, with an optional return time for round-trip bookings.",
+    "examples_en": [
+      "I need to book a one-way flight from Los Angeles, CA leaving on 15/03/2024 at 10:00 AM.",
+      "Please reserve a round-trip ticket for me departing from Paris, France on 20/05/2024 at 08:30 and returning on 25/05/2024 at 18:00.",
+      "Book a flight for me from New York, NY departing on 01/12/2023 at 14:15."
+    ],
+    "examples_ru": [
+      "Забронируй мне билет из Лос-Анджелеса, Калифорния, вылет 15/03/2024 в 10:00.",
+      "Мне нужно забронировать обратный билет из Парижа, Франция, вылет 20/05/2024 в 08:30, а возвращение 25/05/2024 в 18:00.",
+      "Забронируй рейс из Нью-Йорка, Нью-Йорк, вылетающий 01/12/2023 в 14:15."
+    ]
+  },
+  "requests_get__v2": {
+    "when_to_use": "Use this tool to retrieve a list of network nodes belonging to a specific fabric by sending an HTTP GET request to the telemetry API endpoint.",
+    "examples_en": [
+      "Show me all the nodes in the production fabric.",
+      "I need a list of nodes for the test-environment fabric.",
+      "Retrieve the node inventory for the main-datacenter fabric."
+    ],
+    "examples_ru": [
+      "Покажи все узлы в производственном фабре.",
+      "Мне нужен список узлов для фабу тестовой среды.",
+      "Получи инвентарь узлов для фабу основного дата-центра."
+    ]
+  },
+  "record__v2": {
+    "when_to_use": "Use this tool to classify and record customer service queries into specific categories such as money transfers, transaction inquiries, credit limit requests, or account linking issues.",
+    "examples_en": [
+      "I want to send money from my checking account to my savings account.",
+      "Can you show me my recent purchases and deposits?",
+      "I need to increase my credit card limit because I'm making a large purchase."
+    ],
+    "examples_ru": [
+      "Я хочу перевести деньги с текущего счета на сберегательный.",
+      "Покажи мне мои последние покупки и пополнения.",
+      "Мне нужно увеличить лимит по кредитной карте для крупной покупки."
+    ]
+  },
+  "cmd_controller_execute__v2": {
+    "when_to_use": "Use this tool to execute system-level commands on Windows, supporting single or chained commands via '&&', with optional timing measurement in seconds or milliseconds.",
+    "examples_en": [
+      "Run the directory listing command and then print a completion message on Windows.",
+      "Execute a system command and measure how long it takes in milliseconds.",
+      "Chain multiple Windows commands together using the && operator."
+    ],
+    "examples_ru": [
+      "Выполните команду просмотра директории и выведите сообщение об окончании на Windows.",
+      "Запустите системную команду и измерьте время её выполнения в миллисекундах.",
+      "Свяжите несколько команд Windows оператором && для последовательного выполнения."
+    ]
+  },
+  "reverse_input": {
+    "when_to_use": "Use this tool to invert the provided input value, reversing the character order for strings, negating the value for numbers, or flipping the boolean state.",
+    "examples_en": [
+      "Can you reverse the string 'hello'?",
+      "What is the negative of 42?",
+      "Flip the boolean value true."
+    ],
+    "examples_ru": [
+      "Переверни строку 'привет' задом наперед.",
+      "Какой будет отрицательное значение числа 10?",
+      "Инвертируй логическое значение false."
+    ]
+  },
+  "Movies_3_FindMovies": {
+    "when_to_use": "Use this tool to search for movies by specifying the director, genre, and/or cast members, allowing 'dontcare' for any parameter not relevant to the user's query.",
+    "examples_en": [
+      "Find me a mystery movie directed by David Fincher.",
+      "I want to watch a comedy with Ryan Reynolds.",
+      "Show me sci-fi films directed by Christopher Nolan."
+    ],
+    "examples_ru": [
+      "Найди мне фильм ужасов с участием Джареда Лето.",
+      "Покажи комедии, снятые Квентином Тарантино.",
+      "Мне нужен фантастический фильм с Леонардо ДиКаприо."
+    ]
+  },
+  "Weather_1_GetWeather": {
+    "when_to_use": "Use this tool to retrieve the weather forecast for a specific city on a given date, defaulting to the current date if no date is specified.",
+    "examples_en": [
+      "What is the weather like in London on 2023-12-25?",
+      "Can you tell me the forecast for Tokyo today?",
+      "I need to know the weather conditions in New York for next Monday."
+    ],
+    "examples_ru": [
+      "Какая погода будет в Москве 1 января 2024 года?",
+      "Узнай прогноз погоды в Санкт-Петербурге на сегодня.",
+      "Какая температура ожидается в Берлине завтра?"
+    ]
+  },
+  "extractor_extract_information": {
+    "when_to_use": "Use this tool to extract structured data such as names and ages from a list of records according to a specific schema like personal_info, employment_record, or educational_background.",
+    "examples_en": [
+      "Pull out the names and ages from this list of employee records using the personal_info schema.",
+      "I need to extract structured data from these documents focusing on names and ages, specifically for the educational_background schema.",
+      "Process this dataset to get the name and age fields based on the employment_record schema."
+    ],
+    "examples_ru": [
+      "Извлеки имена и возрасты из этого списка записей сотрудников, используя схему personal_info.",
+      "Мне нужно извлечь структурированные данные из этих документов, сосредоточившись на именах и возрастах, по схеме educational_background.",
+      "Обработай этот набор данных, чтобы получить поля имени и возраста на основе схемы employment_record."
+    ]
+  },
+  "sum_numbers": {
+    "when_to_use": "Use this tool when the user needs to calculate the total sum of a specific set of numerical values provided as a list.",
+    "examples_en": [
+      "What is the total of 10, 20, and 30?",
+      "Add up these numbers: 5.5, 10.5, and 4.",
+      "I need the sum of the values [100, 200, 300]."
+    ],
+    "examples_ru": [
+      "Посчитай сумму чисел 10, 20 и 30.",
+      "Сложи эти значения: 5.5, 10.5 и 4.",
+      "Какова сумма списка [100, 200, 300]?"
+    ]
+  },
+  "get_temperature": {
+    "when_to_use": "Use this tool to retrieve the current or historical temperature for a specific location in a specified unit of measurement.",
+    "examples_en": [
+      "What is the current temperature in Paris, France in Celsius?",
+      "Get the temperature in Tokyo, Japan in Fahrenheit for 2023-10-01 12:00:00.",
+      "Check the temperature in Kelvin for New York, USA right now."
+    ],
+    "examples_ru": [
+      "Какая сейчас температура в Париже, Франция в градусах Цельсия?",
+      "Узнай температуру в Токио, Япония в Фаренгейтах на 2023-10-01 12:00:00.",
+      "Проверь температуру в Кельвинах для Нью-Йорка, США прямо сейчас."
+    ]
+  },
+  "play_spotify_song__v2": {
+    "when_to_use": "Use this tool to search for and play a specific song on Spotify by providing a search query, target device ID, and optional playback flag.",
+    "examples_en": [
+      "Play Bohemian Rhapsody by Queen on my living room speaker.",
+      "Find and start playing the latest Taylor Swift track on my phone.",
+      "Search for 'Imagine Dragons' and play their song Believer on the kitchen smart speaker."
+    ],
+    "examples_ru": [
+      "Включи песню Bohemian Rhapsody группы Queen на моем телевизоре.",
+      "Найди и запусти трек Imagine Dragons на моем смартфоне.",
+      "Играй песню Believer на умной колонке на кухне."
+    ]
+  },
+  "set_volume": {
+    "when_to_use": "Use this tool to adjust the global audio volume level for all playback devices, accepting an integer value between 0 and 100.",
+    "examples_en": [
+      "Please turn the volume up to 80 percent.",
+      "Set the system volume to mute.",
+      "I need the audio at maximum volume, so set it to 100."
+    ],
+    "examples_ru": [
+      "Установи громкость на 50 процентов.",
+      "Сделай звук полностью выключенным.",
+      "Поставь громкость на максимум."
+    ]
+  },
+  "record__v3": {
+    "when_to_use": "Use this tool to categorize user queries into specific intent groups such as automatic withdrawals, payment information, mortgage income requirements, or out-of-scope categories.",
+    "examples_en": [
+      "How do I set up automatic bill payments for my credit card?",
+      "What is the minimum income needed to qualify for a home loan?",
+      "I want to know about your company's history."
+    ],
+    "examples_ru": [
+      "Как настроить автоматический вывод средств на мой счет?",
+      "Какие документы нужны для проверки платежеспособности при ипотеке?",
+      "Где я могу проверить дату следующего платежа по карте?"
+    ]
+  },
+  "book_flight__v3": {
+    "when_to_use": "Use this tool to book a flight when the user provides a specific departure location (city/state or airport code) and a departure date after March 14, 2024.",
+    "examples_en": [
+      "I need to book a flight leaving from New York, NY on 20/05/2024.",
+      "Please reserve a seat for a flight departing from LAX on 01/06/2024.",
+      "Book me a flight out of Chicago, IL for 15/04/2024."
+    ],
+    "examples_ru": [
+      "Забронируйте рейс из Нью-Йорка, штат Нью-Йорк, вылетающий 20/05/2024.",
+      "Пожалуйста, забронируйте билет на рейс, вылетающий из LAX 01/06/2024.",
+      "Забронируйте мне рейс из Чикаго, штат Иллинойс, на 15/04/2024."
+    ]
+  },
+  "get_weather_by_coordinates": {
+    "when_to_use": "Use this tool to retrieve current weather information for a specific location when the city name and its precise latitude and longitude coordinates are known.",
+    "examples_en": [
+      "What is the current weather in Tokyo at 35.6895, 139.6917?",
+      "Check the weather conditions for Paris, France using coordinates 48.8566 and 2.3522.",
+      "I need the weather report for Sydney, Australia at -33.8688, 151.2093."
+    ],
+    "examples_ru": [
+      "Какая сейчас погода в Токио по координатам 35.6895, 139.6917?",
+      "Узнай погоду в Париже, Франция, используя координаты 48.8566 и 2.3522.",
+      "Мне нужен отчет о погоде в Сиднее, Австралия, по координатам -33.8688, 151.2093."
+    ]
+  },
+  "requests_get__v3": {
+    "when_to_use": "Use this tool to fetch data from a specific web resource by sending an HTTP GET request to a provided URL, optionally including query parameters.",
+    "examples_en": [
+      "Retrieve the latest news articles from the API endpoint.",
+      "Fetch user profile details for ID 12345.",
+      "Get the current weather data for London."
+    ],
+    "examples_ru": [
+      "Получить последние новости с указанного API.",
+      "Загрузить данные профиля пользователя по его ID.",
+      "Получить текущие погодные данные для Москвы."
+    ]
+  },
+  "get_service_id": {
+    "when_to_use": "Use this tool to retrieve the unique numeric identifier for a specific service type, such as cleaning or ironing, based on the provided service ID option.",
+    "examples_en": [
+      "What is the ID for the ironing service?",
+      "I need to look up the service code for cleaning.",
+      "Can you tell me the identifier for service number 2?"
+    ],
+    "examples_ru": [
+      "Какой идентификатор у услуги глажки?",
+      "Мне нужно узнать код для услуги уборки.",
+      "Скажите, пожалуйста, номер услуги под кодом 2."
+    ]
+  },
+  "get_movies": {
+    "when_to_use": "Use this tool to retrieve a list of movies currently playing in a specific city, with optional filtering by cinema hall, date, language, or format.",
+    "examples_en": [
+      "What movies are showing in New York today?",
+      "Find IMAX movies playing in Los Angeles on 2023-12-25.",
+      "List all Spanish language films in Chicago this weekend."
+    ],
+    "examples_ru": [
+      "Какие фильмы идут сегодня в Москве?",
+      "Найди фильмы на 3D в кинотеатре 'Октябрь' в Санкт-Петербурге.",
+      "Покажи фильмы на английском языке в Нью-Йорке на эту пятницу."
+    ]
+  },
+  "analysis_api_AnalysisApi_retrieve_analysis": {
+    "when_to_use": "Use this tool to retrieve the detailed analysis history or trail for a specific vulnerability within a given project and component using their respective UUIDs.",
+    "examples_en": [
+      "Show me the analysis history for the SQL injection vulnerability in the user module of project X.",
+      "I need to see the full analysis trail for component 550e8400-e29b-41d4-a716-446655440000 regarding vulnerability 7c9e6679-7425-40de-944b-e07fc1f90ae7 in project 123e4567-e89b-12d3-a456-426614174000.",
+      "Retrieve the analysis details for the cross-site scripting issue found in the login component."
+    ],
+    "examples_ru": [
+      "Покажи историю анализа уязвимости SQL-инъекции в модуле пользователей проекта X.",
+      "Мне нужно увидеть полный след анализа для компонента 550e8400-e29b-41d4-a716-446655440000 относительно уязвимости 7c9e6679-7425-40de-944b-e07fc1f90ae7 в проекте 123e4567-e89b-12d3-a456-426614174000.",
+      "Получить детали анализа проблемы межсайтового скриптинга, найденной в компоненте входа в систему."
+    ]
+  },
+  "flight_status_check": {
+    "when_to_use": "Use this tool to retrieve the current status of a specific flight by providing the airline name, the passenger's full name, and the associated ticket number.",
+    "examples_en": [
+      "Can you tell me if my flight with Delta is on time? My name is John Smith and the ticket number is 1234567890.",
+      "I need to check the status of United Airlines flight for passenger Jane Doe, ticket number 9876543210.",
+      "Please verify the current status of the flight for Alex Johnson on American Airlines, ticket number 555666777."
+    ],
+    "examples_ru": [
+      "Проверьте статус рейса авиакомпании Aeroflot для пассажира Иван Иванов, номер билета 111222333.",
+      "Мне нужно узнать, вылетел ли мой рейс с S7 Airlines. Меня зовут Мария Петрова, билет номер 444555666.",
+      "Какой сейчас статус у рейса Air France для пассажира Pierre Dupont, билет 777888999."
+    ]
+  },
+  "play_song": {
+    "when_to_use": "Use this tool when the user explicitly requests to play a specific song by a particular artist.",
+    "examples_en": [
+      "Play Bohemian Rhapsody by Queen.",
+      "I want to listen to Shape of You by Ed Sheeran.",
+      "Can you play Billie Jean by Michael Jackson?"
+    ],
+    "examples_ru": [
+      "Включи Bohemian Rhapsody группы Queen.",
+      "Хочу послушать Shape of You от Ed Sheeran.",
+      "Запусти Billie Jean в исполнении Майкла Джексона."
+    ]
+  },
+  "get_service_id__v2": {
+    "when_to_use": "Use this tool to retrieve the unique identifier for a specific housekeeping service, such as cleaning or ironing, by specifying the service ID and the unit of measurement.",
+    "examples_en": [
+      "I need to book a cleaning session, can you get the ID for that?",
+      "What is the service ID for ironing when billed by the hour?",
+      "Please fetch the identifier for the cleaning service using 'session' as the unit."
+    ],
+    "examples_ru": [
+      "Мне нужно заказать уборку, какой у этого услуги ID?",
+      "Какой идентификатор у услуги глажки, если оплата почасовая?",
+      "Получите ID для услуги уборки, используя единицу измерения 'session'."
+    ]
+  },
+  "uber_ride": {
+    "when_to_use": "Use this tool to find a suitable Uber ride option by specifying the pickup address, desired ride type (plus, comfort, or black), and the maximum waiting time in minutes.",
+    "examples_en": [
+      "I need a ride from 123 Main St, Springfield, IL, and I'm willing to wait up to 10 minutes for a Comfort car.",
+      "Book a Black Uber for me at 456 Oak Ave, Chicago, IL, with a maximum wait time of 5 minutes.",
+      "Find me a Plus ride starting from 789 Pine Rd, Austin, TX, and I can wait for 15 minutes."
+    ],
+    "examples_ru": [
+      "Мне нужна поездка Uber из 123 Main St, Springfield, IL, и я готов ждать до 10 минут для автомобиля Comfort.",
+      "Забронируйте для меня Uber Black по адресу 456 Oak Ave, Chicago, IL, с максимальным временем ожидания 5 минут.",
+      "Найдите мне поездку Uber Plus, начиная с 789 Pine Rd, Austin, TX, и я могу ждать 15 минут."
+    ]
+  },
+  "update_user_profile": {
+    "when_to_use": "Use this tool to modify specific fields within a user's profile record in the database, with an option to trigger a notification to the user regarding the changes.",
+    "examples_en": [
+      "Please update my email address to newemail@example.com and let me know about the change.",
+      "Change the user's display name to 'John Doe' without sending any notifications.",
+      "I need to update the profile for user 12345, specifically their bio and location, and notify them."
+    ],
+    "examples_ru": [
+      "Обновите адрес электронной почты пользователя на newemail@example.com и отправьте уведомление.",
+      "Измените имя профиля для пользователя 67890 на 'Анна' без отправки уведомлений.",
+      "Мне нужно обновить биографию и город пользователя, убедитесь, что он получил уведомление об изменении."
+    ]
+  },
+  "change_food": {
+    "when_to_use": "Use this tool to update a specific food item in an order by specifying the item name and a comma-separated list of modifications, such as ingredient exclusions or preparation changes.",
+    "examples_en": [
+      "I'd like to change my burger to have no onions and extra cheese.",
+      "Please modify the pasta dish to be gluten-free and add extra garlic.",
+      "Change the salad to remove croutons and make the dressing on the side."
+    ],
+    "examples_ru": [
+      "Я хочу изменить свой бургер, убрав лук и добавив сыр.",
+      "Пожалуйста, измените блюдо из пасты, чтобы оно было без глютена и с добавлением чеснока.",
+      "Измените салат, убрав сухарики и заправку отдельно."
+    ]
+  },
+  "uber_ride__v2": {
+    "when_to_use": "Use this tool to find and book an Uber ride when the user provides their starting location, specifies a preferred ride type (plus, comfort, or black), and indicates the maximum wait time they are willing to accept.",
+    "examples_en": [
+      "I need a black car from 123 Main St, New York, NY, USA, and I can wait up to 10 minutes.",
+      "Find me a Comfort ride starting at 456 Oak Ave, Los Angeles, CA, USA with a 5-minute wait limit.",
+      "Book a Plus ride for me at 789 Pine Rd, Chicago, IL, USA, max wait time 15 minutes."
+    ],
+    "examples_ru": [
+      "Мне нужен черный автомобиль с адреса 123 Main St, New York, NY, USA, время ожидания не более 10 минут.",
+      "Найдите мне комфортный поездку с адреса 456 Oak Ave, Los Angeles, CA, USA, максимальное время ожидания 5 минут.",
+      "Забронируйте поездку Plus по адресу 789 Pine Rd, Chicago, IL, USA, время ожидания до 15 минут."
+    ]
+  },
+  "cmd_controller_execute__v3": {
+    "when_to_use": "Use this tool to execute arbitrary Windows command-line instructions via the operating system's command interpreter, with the option to specify the time unit for execution duration.",
+    "examples_en": [
+      "Run the ipconfig command to display network configuration.",
+      "Execute dir /w to list files in the current directory with wide format.",
+      "Run ping 8.8.8.8 to check connectivity to Google DNS."
+    ],
+    "examples_ru": [
+      "Выполните команду ipconfig для отображения сетевой конфигурации.",
+      "Запустите команду dir /w для вывода списка файлов в текущей директории.",
+      "Выполните ping 8.8.8.8 для проверки связи с DNS Google."
+    ]
+  },
+  "ChaFod": {
+    "when_to_use": "Use this tool when a customer explicitly requests to change their selected food item to one of the available options (PIZZA, BURGER, SALAD, SOUP, STEAK).",
+    "examples_en": [
+      "I would like to change my order to a burger.",
+      "Please switch my meal to pizza instead.",
+      "Can I get soup instead of the current selection?"
+    ],
+    "examples_ru": [
+      "Я хочу изменить заказ на бургер.",
+      "Пожалуйста, замените мое блюдо на пиццу.",
+      "Могу ли я получить суп вместо текущего выбора?"
+    ]
+  },
+  "parseAnswer": {
+    "when_to_use": "Use this tool to validate and extract a meaningful answer from a raw text string generated by a language model, returning a default response if the content is invalid or unparseable.",
+    "examples_en": [
+      "Check if the generated text contains a valid answer or if I should use a fallback response.",
+      "Parse this raw output to see if it holds a proper answer.",
+      "Validate the text string to determine if a usable answer can be formulated."
+    ],
+    "examples_ru": [
+      "Проверьте, содержит ли сгенерированный текст валидный ответ или нужно использовать ответ по умолчанию.",
+      "Разберите этот сырой вывод, чтобы определить, можно ли сформулировать правильный ответ.",
+      "Проверьте текстовую строку на наличие осмысленного ответа."
+    ]
+  },
+  "search_hotels": {
+    "when_to_use": "Use this tool when the user wants to find available hotels in a specific city or region by providing a location.",
+    "examples_en": [
+      "Find me some hotels in Paris, France.",
+      "I need to book a place to stay in Seattle, WA.",
+      "Show me hotel options in London, UK."
+    ],
+    "examples_ru": [
+      "Найди отели в Париже, Франция.",
+      "Мне нужно найти место для проживания в Сиэтле, штат Вашингтон.",
+      "Покажи варианты отелей в Лондоне, Великобритания."
+    ]
+  },
+  "get_service_id__v3": {
+    "when_to_use": "Use this tool to retrieve the unique service ID for a specific service type (such as cleaning or ironing) in a particular province, optionally filtered by a minimum provider rating.",
+    "examples_en": [
+      "What is the service ID for ironing in Bangkok?",
+      "Find the ID for comprehensive cleaning services in Chiang Mai with a rating of at least 4.5.",
+      "I need the service ID for standard cleaning in Chonburi."
+    ],
+    "examples_ru": [
+      "Какой идентификатор услуги для глажки в Бангкоке?",
+      "Найдите ID для услуги комплексной уборки в Чиангмае с рейтингом не ниже 4.5.",
+      "Мне нужен идентификатор услуги для стандартной уборки в Чонбури."
+    ]
+  },
+  "play_song__v2": {
+    "when_to_use": "Use this tool to start playing a specific song on a designated device via Spotify, optionally specifying the artist and streaming quality.",
+    "examples_en": [
+      "Play the song with ID 4iV5W9uYEdYUVa79Axb7Rh on my living room speaker.",
+      "I want to listen to a track by The Weeknd in high quality on my phone.",
+      "Start playing song 1234567890 on the default device with medium streaming quality."
+    ],
+    "examples_ru": [
+      "Запусти песню с ID 4iV5W9uYEdYUVa79Axb7Rh на колонке в гостиной.",
+      "Хочу послушать трек The Weeknd в высоком качестве на телефоне.",
+      "Включи песню 1234567890 на устройстве по умолчанию со средним качеством потока."
+    ]
+  },
+  "text_to_speech_convert__v2": {
+    "when_to_use": "Use this tool to convert a specific text string into an audio file with customizable language, gender, and speech speed.",
+    "examples_en": [
+      "Please read this paragraph out loud for me.",
+      "Convert the following sentence into speech using a female voice in French.",
+      "I need an audio version of this text spoken slowly in German."
+    ],
+    "examples_ru": [
+      "Прочитай этот текст вслух.",
+      "Преобразуй этот фрагмент в аудио с женским голосом на английском языке.",
+      "Сделай аудиозапись этого текста на итальянском языке с быстрой скоростью чтения."
+    ]
+  },
+  "get_service_providers__v2": {
+    "when_to_use": "Use this tool to find a list of service providers filtered by specific service type, geographic location (province, district, sub-district), minimum rating, and availability date.",
+    "examples_en": [
+      "Find cleaning services in Bangkok with a rating of at least 4.5.",
+      "I need an ironing service provider in Chiang Mai available starting from next Monday.",
+      "Show me comprehensive cleaning services in Chonburi with a 5-star rating."
+    ],
+    "examples_ru": [
+      "Найдите клининговые услуги в Бангкоке с рейтингом не ниже 4.5.",
+      "Мне нужен исполнитель для глажки одежды в Чиангмае, доступный начиная со следующего понедельника.",
+      "Покажите услуги комплексной уборки в Чонбури с рейтингом 5 звезд."
+    ]
+  },
+  "process_data": {
+    "when_to_use": "Use this tool to preprocess raw numerical and categorical data for machine learning by applying normalization, encoding categorical variables, and handling missing values.",
+    "examples_en": [
+      "Prepare this dataset for training by scaling the numbers and converting categories using one-hot encoding.",
+      "Normalize the input values and replace any missing data points with the median.",
+      "Encode the categorical labels using label encoding and fill missing entries with the most frequent value."
+    ],
+    "examples_ru": [
+      "Подготовьте этот набор данных для обучения, масштабировав числа и преобразовав категории с помощью one-hot кодирования.",
+      "Нормализуйте входные значения и замените отсутствующие данные медианой.",
+      "Кодируйте категориальные метки с помощью label encoding и заполните пропущенные значения наиболее частым значением."
+    ]
+  },
+  "answer_question": {
+    "when_to_use": "Use this tool when the automated system is unable to answer a user's question and requires escalation to a human agent, specifying the query, urgency level, and language.",
+    "examples_en": [
+      "I can't find the answer to this technical issue, please connect me to a support agent immediately.",
+      "The bot doesn't know how to handle this refund request, escalate it to a human with high priority.",
+      "I have a complex billing question that the AI can't resolve, please transfer me to an agent in English."
+    ],
+    "examples_ru": [
+      "Я не могу решить эту проблему, пожалуйста, соедините меня с оператором.",
+      "Бот не знает ответа на этот вопрос, передайте запрос человеку с высоким приоритетом.",
+      "У меня сложный вопрос по счету, который ИИ не может обработать, переведите меня на агента на русском языке."
+    ]
+  },
+  "get_service_id__v4": {
+    "when_to_use": "Use this tool to retrieve the unique service identifier for a specific service type, location, and rating criteria within a given province.",
+    "examples_en": [
+      "Find the service ID for a cleaning service in Watthana, Bangkok with a 4.5 rating.",
+      "What is the identifier for an ironing service in Thon Buri, Chiang Mai?",
+      "Get the service ID for comprehensive cleaning in Chonburi district with a 4.0 rating."
+    ],
+    "examples_ru": [
+      "Найдите идентификатор услуги для клининга в районе Ваттхана, Бангкок, с рейтингом 4.5.",
+      "Какой идентификатор у услуги глажки в Тхонбури, Чиангмай?",
+      "Получите ID услуги для комплексной уборки в Чонбури с рейтингом 4.0."
+    ]
+  },
+  "get_latest_carbon_intensity": {
+    "when_to_use": "Use this tool to retrieve the most recent carbon intensity data for a specific geographic zone to assess the environmental impact of electricity consumption in that area.",
+    "examples_en": [
+      "What is the current carbon intensity in California?",
+      "I need to check the latest carbon emissions data for New York.",
+      "Can you tell me the most recent carbon intensity for the Texas grid?"
+    ],
+    "examples_ru": [
+      "Какова текущая углеродоемкость в Калифорнии?",
+      "Мне нужно узнать последние данные по выбросам углерода для Нью-Йорка.",
+      "Сможешь сказать самую свежую углеродоемкость для энергосистемы Техаса?"
+    ]
+  },
+  "connectBluetooth": {
+    "when_to_use": "Use this tool to establish a Bluetooth connection with a specific device by name, optionally configuring the connection timeout and automatic reconnection behavior.",
+    "examples_en": [
+      "Connect to my wireless headphones.",
+      "Pair with the Bluetooth speaker named 'LivingRoom' with a 10-second timeout.",
+      "Connect to the device 'SmartWatch' and enable auto-reconnect."
+    ],
+    "examples_ru": [
+      "Подключись к моим беспроводным наушникам.",
+      "Соедини с Bluetooth-колонкой 'LivingRoom' с таймаутом 10 секунд.",
+      "Подключись к устройству 'SmartWatch' и включи автоматическое переподключение."
+    ]
+  },
+  "extractor_extract_information__v2": {
+    "when_to_use": "Use this tool to extract structured personal details such as name, age, and nickname from an array of raw data objects that conform to a specific schema.",
+    "examples_en": [
+      "Please parse this list of user records and pull out their names, ages, and nicknames.",
+      "I have a batch of unstructured person data; can you extract the key fields like name and age for me?",
+      "Take this array of dictionaries and return only the name, age, and optional nickname for each entry."
+    ],
+    "examples_ru": [
+      "Извлеките из этого массива данных имена, возраст и никнеймы пользователей.",
+      "Пожалуйста, обработайте этот список записей и выделите структурированную информацию о людях.",
+      "Нужно получить имена и возраст из предоставленного массива объектов с данными."
+    ]
+  },
+  "requests_get__v4": {
+    "when_to_use": "Use this tool to fetch a list of Business Unit products from the API, specifying whether to retrieve all available products or only those associated with the current user.",
+    "examples_en": [
+      "Show me all the products available in the business unit.",
+      "I need to see only the products linked to my user account.",
+      "Retrieve the full catalog of BU products for me."
+    ],
+    "examples_ru": [
+      "Покажи все продукты бизнес-единицы.",
+      "Мне нужно увидеть только те продукты, которые связаны с моим аккаунтом.",
+      "Получи полный каталог продуктов БЕ."
+    ]
+  },
+  "calculate_tax": {
+    "when_to_use": "Use this tool to calculate the final purchase price including sales tax, discounts, and special tax rules for a specific location in the United States.",
+    "examples_en": [
+      "What is the total cost of a $100 item in Los Angeles, California?",
+      "Calculate the final price for a $50 purchase in New York City with a 10% discount.",
+      "How much will I pay for a $200 item in Texas if it is tax-exempt?"
+    ],
+    "examples_ru": [
+      "Какова итоговая стоимость покупки на 100 долларов в Калифорнии?",
+      "Рассчитайте финальную цену за товар на 50 долларов в Нью-Йорке со скидкой 10%.",
+      "Сколько я заплачу за товар на 200 долларов в Техасе, если он освобожден от налогов?"
+    ]
+  },
+  "classify": {
+    "when_to_use": "Use this tool to categorize user input queries into specific predefined groups such as casual greetings or account linking inquiries.",
+    "examples_en": [
+      "Hey there, how are you doing today?",
+      "I need help connecting my savings account to my main profile.",
+      "Hi, just wanted to say hello."
+    ],
+    "examples_ru": [
+      "Привет, как дела?",
+      "Мне нужно привязать свой счет к профилю.",
+      "Здравствуйте, просто хотел поздороваться."
+    ]
+  },
+  "raptor_mpn_specs": {
+    "when_to_use": "Use this tool to retrieve detailed specifications, including optional images, for a specific component by providing its unique identifier such as an MPN, SKU, or Part Number.",
+    "examples_en": [
+      "Find the datasheet for MPN 123-456-789.",
+      "Get the specs for SKU ABC-12345 with images included.",
+      "Look up the technical details for part number XYZ-999."
+    ],
+    "examples_ru": [
+      "Найти спецификации для MPN 123-456-789.",
+      "Получить характеристики для SKU ABC-12345 с изображениями.",
+      "Найти технические данные для номера детали XYZ-999."
+    ]
+  },
+  "inventory_restock_check": {
+    "when_to_use": "Use this tool to verify current stock levels for specific items and determine if restocking is necessary based on a defined minimum threshold.",
+    "examples_en": [
+      "Check if we need to reorder the blue widgets, the red gears, and the green springs.",
+      "Tell me which items are below the 50-unit threshold and require restocking.",
+      "Verify inventory levels for these product IDs and include discontinued items in the report."
+    ],
+    "examples_ru": [
+      "Проверьте уровень запасов для указанных товаров и определите, требуется ли пополнение.",
+      "Нужно ли заказывать новые партии для этих артикулов, если порог составляет 100 единиц?",
+      "Посмотрите остатки на складе для этих ID товаров, включая снятые с производства позиции."
+    ]
+  },
+  "record__v4": {
+    "when_to_use": "Use this tool to categorize and log user intents related to banking operations such as card management, account inquiries, payments, and branch information.",
+    "examples_en": [
+      "I need to find the nearest ATM to my current location.",
+      "Please help me cancel my lost debit card immediately.",
+      "What are the working hours for the downtown branch?"
+    ],
+    "examples_ru": [
+      "Где находится ближайший банкомат?",
+      "Мне нужно активировать новую банковскую карту.",
+      "Как оплатить кредит по автомобилю?"
+    ]
+  },
+  "get_service_id__v5": {
+    "when_to_use": "Use this tool to retrieve the unique identifier for a specific housekeeping service (such as cleaning, ironing, massage, or big cleaning) when the user specifies the service type and quantity.",
+    "examples_en": [
+      "I need to book a cleaning service for 3 rooms.",
+      "Please get the ID for an ironing service for 5 items.",
+      "I want to schedule a massage service, just one unit."
+    ],
+    "examples_ru": [
+      "Мне нужно заказать уборку на 3 номера.",
+      "Получите ID для услуги глажки на 5 вещей.",
+      "Я хочу заказать массаж, одна единица услуги."
+    ]
+  },
+  "get_sensor_alerts": {
+    "when_to_use": "Use this tool to retrieve paginated lists of sensor-generated alerts within a specific time range, optionally filtered by network, sensor serial number, or specific trigger metrics.",
+    "examples_en": [
+      "Show me all humidity alerts from sensor SN12345 over the last 24 hours.",
+      "I need a list of CO2 alerts for network ID 99 between January 1st and January 31st.",
+      "Retrieve the first page of alerts triggered by noise levels for all sensors in the system."
+    ],
+    "examples_ru": [
+      "Покажи мне все оповещения о влажности с датчика SN12345 за последние 24 часа.",
+      "Мне нужен список оповещений о уровне CO2 для сети с ID 99 с 1 по 31 января.",
+      "Получи первую страницу оповещений, вызванных уровнем шума, для всех датчиков в системе."
+    ]
+  },
+  "play_artist": {
+    "when_to_use": "Use this tool when the user wants to start playing music specifically from a particular artist's discography.",
+    "examples_en": [
+      "Play all songs by The Beatles.",
+      "I want to listen to everything by Adele.",
+      "Start playing tracks from Taylor Swift."
+    ],
+    "examples_ru": [
+      "Включи все песни группы Queen.",
+      "Хочу послушать всё от Eminem.",
+      "Запусти музыку от Coldplay."
+    ]
+  },
+  "reschedule": {
+    "when_to_use": "Use this tool to change the scheduled time of an existing event to a new date and time, ensuring the correct timezone is applied.",
+    "examples_en": [
+      "Move the team meeting to next Tuesday at 3 PM New York time.",
+      "Reschedule my dentist appointment for tomorrow at 10:00 AM in London.",
+      "Change the webinar start time to 2023-11-15T14:00:00Z in UTC."
+    ],
+    "examples_ru": [
+      "Перенеси встречу на завтра в 15:00 по времени Токио.",
+      "Измени время моего собеседования на 2023-12-01T09:00:00Z в часовом поясе UTC.",
+      "Перенеси звонок на следующую пятницу в 10:00 по Лондону."
+    ]
+  },
+  "requests_get__v5": {
+    "when_to_use": "Use this tool to retrieve the topology information of a specific application by sending a GET request to the provided server URL endpoint.",
+    "examples_en": [
+      "Show me the current topology for the application hosted at 192.168.1.10.",
+      "Fetch the application structure from https://10.0.0.5/api/v1/applications/topologies.",
+      "Get the topology details for the service running on server 172.16.0.2."
+    ],
+    "examples_ru": [
+      "Получите топологию приложения, размещенного на 192.168.1.10.",
+      "Загрузите структуру приложения с https://10.0.0.5/api/v1/applications/topologies.",
+      "Получите детали топологии для сервиса, работающего на сервере 172.16.0.2."
+    ]
+  },
+  "requests_get__v6": {
+    "when_to_use": "Use this tool to retrieve insights groups information by sending a GET request to a specific URL with optional query parameters.",
+    "examples_en": [
+      "Fetch the insights groups data from the main dashboard endpoint.",
+      "Get insights groups information filtered by the 'active' status parameter.",
+      "Retrieve insights groups details using the provided API URL and specific query filters."
+    ],
+    "examples_ru": [
+      "Получите данные групп аналитики с основной конечной точки.",
+      "Запросите информацию о группах аналитики с фильтром по статусу 'активный'.",
+      "Получите сведения о группах аналитики, используя указанный URL API и параметры запроса."
+    ]
+  },
+  "todo__v2": {
+    "when_to_use": "Use this tool to manage a personal task list by adding new items, deleting existing ones, or updating the details of current tasks.",
+    "examples_en": [
+      "Please add 'buy groceries' to my to-do list.",
+      "I need to remove the task 'call dentist' from my list.",
+      "Update the task 'finish report' to mark it as high priority."
+    ],
+    "examples_ru": [
+      "Добавь задачу 'купить молоко' в мой список дел.",
+      "Удали задачу 'позвонить врачу' из моего списка.",
+      "Обнови задачу 'подготовить отчет', изменив статус на выполненный."
+    ]
+  },
+  "find_beer": {
+    "when_to_use": "Use this tool to find beer recommendations by filtering on attributes such as brewery, style, taste, aroma, color, alcohol content, bitterness, or food pairings.",
+    "examples_en": [
+      "I'm looking for a hoppy IPA with a fruity aroma.",
+      "Can you suggest a dark stout that pairs well with chocolate?",
+      "Find me a pale lager with low bitterness and a sweet taste."
+    ],
+    "examples_ru": [
+      "Подберите мне светлое пиво с фруктовым ароматом.",
+      "Какой стаут лучше всего сочетается с сыром?",
+      "Ищу пиво с минимальной горечью и сладким вкусом."
+    ]
+  },
+  "detect_beats_and_filter": {
+    "when_to_use": "Use this tool to analyze an audio file and extract the precise timestamps of significant beats, allowing for filtering based on confidence levels and time windows to ensure distinct beat detection.",
+    "examples_en": [
+      "Find the timestamps of all strong beats in this song, ignoring any with low confidence.",
+      "Extract beat times from the audio file, ensuring that only one beat is selected per half-second interval.",
+      "Get a list of beat occurrences in seconds for this track, filtering out the bottom 20% of detected beats."
+    ],
+    "examples_ru": [
+      "Определите временные метки всех значимых ударов в этом аудиофайле, игнорируя те, у которых низкая уверенность.",
+      "Извлеките время ударов из аудио, выбирая только один самый уверенный удар в каждом интервале длительностью 0.5 секунды.",
+      "Получите список временных меток ударов в секундах для этого трека, исключив 20% наименее уверенных обнаруженных ударов."
+    ]
+  },
+  "get_current_weather__v3": {
+    "when_to_use": "Use this tool to retrieve current weather conditions for a specific city and state, allowing the user to specify temperature units in either Celsius or Fahrenheit.",
+    "examples_en": [
+      "What is the current weather in San Francisco, CA?",
+      "Check the temperature in New York, NY in Fahrenheit.",
+      "Get me the weather report for Austin, TX in celsius."
+    ],
+    "examples_ru": [
+      "Какая сейчас погода в Сан-Франциско, CA?",
+      "Узнай температуру в Нью-Йорке, NY в градусах Фаренгейта.",
+      "Какая погода в Остине, TX в Цельсиях?"
+    ]
+  },
+  "get_user_info": {
+    "when_to_use": "Use this tool to retrieve detailed information about a specific user when provided with their unique identifier and any optional special parameters.",
+    "examples_en": [
+      "Can you pull up the profile for user ID 12345?",
+      "I need to check the details for the user with ID 98765, including any special notes.",
+      "Fetch the information for user ID 55555."
+    ],
+    "examples_ru": [
+      "Получи информацию о пользователе с ID 12345.",
+      "Мне нужны детали для пользователя 98765, включая специальные параметры.",
+      "Запроси данные для пользователя с идентификатором 55555."
+    ]
+  },
+  "todo_manager_handle_action": {
+    "when_to_use": "Use this tool to manage a to-do list by adding new tasks, deleting existing ones, updating task details, or marking tasks as completed.",
+    "examples_en": [
+      "Add 'Buy groceries' to my to-do list.",
+      "Mark the task with ID 42 as completed.",
+      "Delete the to-do item with ID 15."
+    ],
+    "examples_ru": [
+      "Добавь 'Купить продукты' в мой список дел.",
+      "Отметь задачу с ID 42 как выполненную.",
+      "Удали элемент списка дел с ID 15."
+    ]
+  },
+  "get_items": {
+    "when_to_use": "Use this tool to retrieve a list of items that have been analyzed for copyright detection, providing descriptors such as logos, tunes, or fonts.",
+    "examples_en": [
+      "Find all items analyzed for copyright issues.",
+      "Show me the list of items checked for copyright detection.",
+      "Retrieve the analyzed items for copyright purposes."
+    ],
+    "examples_ru": [
+      "Получите список элементов, проанализированных на предмет нарушения авторских прав.",
+      "Покажите список элементов, проверенных на наличие авторских прав.",
+      "Извлеките проанализированные элементы для целей обнаружения авторских прав."
+    ]
+  },
+  "sort_array": {
+    "when_to_use": "Use this tool to reorder a list of integers either from smallest to largest or from largest to smallest based on the specified order.",
+    "examples_en": [
+      "Please arrange these numbers in ascending order: [5, 2, 9, 1]",
+      "Sort the following list of integers in descending order: [10, 3, 7, 15]",
+      "I need to sort the array [4, 4, 1, 8] from lowest to highest."
+    ],
+    "examples_ru": [
+      "Отсортируйте этот массив чисел по возрастанию: [5, 2, 9, 1]",
+      "Расположите следующие целые числа в порядке убывания: [10, 3, 7, 15]",
+      "Мне нужно отсорировать массив [4, 4, 1, 8] от меньшего к большему."
+    ]
+  },
+  "get_collectables_in_season": {
+    "when_to_use": "Use this tool to retrieve a list of collectable items, such as bugs, fish, or sea creatures, available in a specific game during a particular season.",
+    "examples_en": [
+      "What bugs can I catch in Animal Crossing during the summer season?",
+      "List all the fish available in the game for the winter season.",
+      "Show me the sea creatures I can collect in the current season."
+    ],
+    "examples_ru": [
+      "Каких жуков можно поймать в игре в летний сезон?",
+      "Список всех рыб, доступных в игре в зимний сезон.",
+      "Покажи морских обитателей, которых можно собрать в текущем сезоне."
+    ]
+  },
+  "parks_find_nearby": {
+    "when_to_use": "Use this tool to find parks in a specified location that offer specific amenities such as tennis courts or running tracks.",
+    "examples_en": [
+      "Find parks in London, UK that have tennis courts.",
+      "I need a park in New York with a running track.",
+      "Search for nearby parks in Paris that offer basketball courts."
+    ],
+    "examples_ru": [
+      "Найди парки в Лондоне, где есть теннисные корты.",
+      "Мне нужен парк в Нью-Йорке с беговой дорожкой.",
+      "Поиск парков в Париже с баскетбольными площадками."
+    ]
+  },
+  "calculate_daily_water_intake": {
+    "when_to_use": "Use this tool to calculate the recommended daily water intake for a specific individual based on their weight, activity level, and climate conditions.",
+    "examples_en": [
+      "How much water should I drink every day if I weigh 70 kilograms?",
+      "Calculate my daily hydration needs for a weight of 85 kg with high activity in a hot climate.",
+      "What is the suggested water intake for a 60 kg person living in a temperate zone with moderate exercise?"
+    ],
+    "examples_ru": [
+      "Сколько воды мне нужно пить в день, если мой вес 70 килограммов?",
+      "Рассчитайте мою дневную потребность в воде для веса 85 кг при высокой активности в жарком климате.",
+      "Какова рекомендуемая норма потребления воды для человека весом 60 кг, живущего в умеренном климате с умеренными физическими нагрузками?"
+    ]
+  },
+  "solve_quadratic_equation": {
+    "when_to_use": "Use this tool to calculate the roots of a quadratic equation when provided with the coefficients a, b, and c.",
+    "examples_en": [
+      "Find the solutions for 2x^2 + 4x - 6 = 0",
+      "What are the roots of the equation x^2 - 5x + 6?",
+      "Calculate the zeros for 3x^2 + 2x + 1 = 0"
+    ],
+    "examples_ru": [
+      "Найдите корни уравнения 2x^2 + 4x - 6 = 0",
+      "Какие корни у уравнения x^2 - 5x + 6?",
+      "Вычислите нули для 3x^2 + 2x + 1 = 0"
+    ]
+  },
+  "soccer_get_last_match": {
+    "when_to_use": "Use this tool to retrieve details about the most recent game played by a specific soccer team, optionally including detailed match statistics.",
+    "examples_en": [
+      "What was the result of the last match for Manchester United?",
+      "Show me the stats from Barcelona's most recent game.",
+      "I need the details of Liverpool's last match, including possession and shots."
+    ],
+    "examples_ru": [
+      "Каков был результат последнего матча Манчестер Юнайтед?",
+      "Покажи статистику последней игры Барселоны.",
+      "Мне нужны детали последнего матча Ливерпуля, включая владение мячом и удары."
+    ]
+  },
+  "find_restaurant": {
+    "when_to_use": "Use this tool to search for nearby restaurants based on specific location, cuisine type, or dietary preferences.",
+    "examples_en": [
+      "Find a sushi place near Central Park.",
+      "I need a vegan restaurant in downtown Chicago.",
+      "Where can I get Italian food close to my current location?"
+    ],
+    "examples_ru": [
+      "Найди ресторан японской кухни рядом с моим местоположением.",
+      "Где можно поесть вегетарианскую еду в центре Москвы?",
+      "Ищу пиццерию неподалеку от моего дома."
+    ]
+  },
+  "get_lawsuit_cases": {
+    "when_to_use": "Use this tool to retrieve lawsuit cases associated with a specific company for a given year, optionally filtered by case status.",
+    "examples_en": [
+      "Find all open lawsuits against Tesla in 2023.",
+      "Show me closed legal cases for Apple from 2022.",
+      "List every lawsuit case involving Microsoft in 2021 regardless of status."
+    ],
+    "examples_ru": [
+      "Найди все открытые судебные дела против Tesla за 2023 год.",
+      "Покажи закрытые юридические дела для Apple за 2022 год.",
+      "Список всех судебных дел, связанных с Microsoft в 2021 году, независимо от статуса."
+    ]
+  },
+  "calculate_dynamic_pricing": {
+    "when_to_use": "Use this tool to compute the final service price by applying a location-based multiplier to a base price, ensuring the result does not fall below a specified minimum threshold.",
+    "examples_en": [
+      "What is the cost for a customer located at 36.2522, -105.3437 if the base price is 50 and the minimum is 40?",
+      "Calculate the dynamic price for a service with a base rate of 100, a minimum of 80, and a location multiplier of 1.5 for the given coordinates.",
+      "Determine the final charge for a user at latitude 36.2522 and longitude -105.3437 using a base price of 30 and a minimum price of 25."
+    ],
+    "examples_ru": [
+      "Рассчитайте цену для клиента по координатам 36.2522, -105.3437, если базовая цена 50, а минимальная 40.",
+      "Вычислите динамическую стоимость услуги с базовой ставкой 100, минимальной ценой 80 и множителем локации 1.5.",
+      "Определите итоговую цену для пользователя в точке 36.2522, -105.3437 при базовой цене 30 и минимальной цене 25."
+    ]
+  },
+  "math_factorial": {
+    "when_to_use": "Use this tool to compute the factorial of a non-negative integer, which is the product of all positive integers less than or equal to that number.",
+    "examples_en": [
+      "What is 5 factorial?",
+      "Calculate the factorial of 10.",
+      "Find the value of 0!."
+    ],
+    "examples_ru": [
+      "Чему равен факториал числа 5?",
+      "Вычислите факториал от 7.",
+      "Найдите факториал числа 0."
+    ]
+  },
+  "calculate_cagr": {
+    "when_to_use": "Use this tool to compute the Compound Annual Growth Rate (CAGR) when provided with the initial investment amount, the final investment amount, and the duration in years.",
+    "examples_en": [
+      "What is the CAGR for an investment that grew from $10,000 to $15,000 over 3 years?",
+      "Calculate the annual growth rate for a portfolio starting at $50,000 and ending at $80,000 after 5 years.",
+      "I need to find the CAGR for a project that started with $200k and ended with $350k in 4 years."
+    ],
+    "examples_ru": [
+      "Каков среднегодовой темп роста (CAGR) для инвестиции, которая выросла с 10 000 до 15 000 долларов за 3 года?",
+      "Рассчитайте годовой темп роста для портфеля, начавшегося с 50 000 долларов и закончившегося 80 000 долларов за 5 лет.",
+      "Мне нужно найти CAGR для проекта, который начался с 200 тысяч и закончился 350 тысячами за 4 года."
+    ]
+  },
+  "celebrity_net_worth_get": {
+    "when_to_use": "Use this tool to retrieve the current estimated net worth of a specific sports celebrity, optionally specifying the output currency.",
+    "examples_en": [
+      "How much is LeBron James worth?",
+      "What is the net worth of Serena Williams in Euros?",
+      "Find the financial worth of Cristiano Ronaldo."
+    ],
+    "examples_ru": [
+      "Каково состояние Леброна Джеймса?",
+      "Сколько стоит Серена Уильямс в евро?",
+      "Узнайте состояние Криштиану Роналду."
+    ]
+  },
+  "museum_info": {
+    "when_to_use": "Use this tool to retrieve specific details, such as opening hours, for a particular museum by providing its name and the desired information type.",
+    "examples_en": [
+      "What time does the Louvre open?",
+      "I need to know the opening hours for the British Museum.",
+      "Can you tell me when the Met Museum is open?"
+    ],
+    "examples_ru": [
+      "Во сколько открывается Лувр?",
+      "Мне нужно узнать часы работы Британского музея.",
+      "Скажите, когда открыт Метрополитен-музей?"
+    ]
+  },
+  "game_valuation": {
+    "when_to_use": "Use this tool to determine the current market price of a specific vintage video game based on its title, release year, and physical condition.",
+    "examples_en": [
+      "How much is a used copy of Super Mario Bros. from 1985 worth?",
+      "What is the market value of a new condition copy of The Legend of Zelda released in 1986?",
+      "I need to know the price of a fair condition copy of Sonic the Hedgehog from 1991."
+    ],
+    "examples_ru": [
+      "Сколько стоит подержанная копия Super Mario Bros. 1985 года выпуска?",
+      "Какова рыночная стоимость новой копии The Legend of Zelda, выпущенной в 1986 году?",
+      "Мне нужно узнать цену игры Sonic the Hedgehog 1991 года в удовлетворительном состоянии."
+    ]
+  },
+  "lawsuit_check_case": {
+    "when_to_use": "Use this tool to verify the details and current status of a specific lawsuit case by providing its unique case ID and the expected closed status.",
+    "examples_en": [
+      "Can you check the status of lawsuit case number 12345?",
+      "I need to verify if case 98765 is closed.",
+      "Please look up the details for lawsuit ID 54321 and confirm its closure status."
+    ],
+    "examples_ru": [
+      "Проверьте статус судебного дела по номеру 12345.",
+      "Нужно убедиться, что дело 98765 закрыто.",
+      "Пожалуйста, найдите информацию о деле с ID 54321 и подтвердите его статус закрытия."
+    ]
+  },
+  "calculate_final_velocity": {
+    "when_to_use": "Use this tool to compute the final velocity of an object moving with constant acceleration when the initial velocity, acceleration, and time duration are known.",
+    "examples_en": [
+      "What is the final speed of a car that starts at 10 m/s, accelerates at 2 m/s^2 for 5 seconds?",
+      "Calculate the velocity after 10 seconds if an object begins at 0 m/s and accelerates at 9.8 m/s^2.",
+      "Find the final velocity given an initial speed of 5 m/s, an acceleration of 3 m/s^2, and a time interval of 4 seconds."
+    ],
+    "examples_ru": [
+      "Какова будет конечная скорость автомобиля, который начинает движение со скоростью 10 м/с, разгоняется с ускорением 2 м/с^2 в течение 5 секунд?",
+      "Вычислите скорость через 10 секунд, если объект начинает движение из состояния покоя с ускорением 9.8 м/с^2.",
+      "Найдите конечную скорость при начальной скорости 5 м/с, ускорении 3 м/с^2 и времени разгона 4 секунды."
+    ]
+  },
+  "send_email__v2": {
+    "when_to_use": "Use this tool to send an email to a specific recipient with a defined subject and body, optionally including CC or BCC addresses.",
+    "examples_en": [
+      "Send an email to john@example.com with the subject 'Meeting Update' and the body 'See you at 3 PM'.",
+      "I need to email alice@company.com about the project deadline, please make sure to CC bob@company.com.",
+      "Draft a message to support@service.com regarding my billing issue and send it immediately."
+    ],
+    "examples_ru": [
+      "Отправь письмо на адрес user@example.com с темой 'Встреча' и текстом 'Жду вас в 10:00'.",
+      "Напиши письмо на email manager@corp.com о статусе проекта и добавь в копию colleague@corp.com.",
+      "Отправь сообщение на support@help.com с вопросом о возврате средств."
+    ]
+  },
+  "multiplayer_game_finder": {
+    "when_to_use": "Use this tool to search for multiplayer games based on specific criteria such as platform compatibility, minimum rating, and genre.",
+    "examples_en": [
+      "Find me some highly-rated Action games for PS5.",
+      "I need a Strategy multiplayer game for Windows 10 with at least a 4.0 rating.",
+      "Show me Adventure games for PS5 with a rating of 3.5 or higher."
+    ],
+    "examples_ru": [
+      "Найди мне мультиплеерные игры жанра Экшен для PS5 с высоким рейтингом.",
+      "Мне нужна стратегия для Windows 10 с рейтингом не ниже 4.0.",
+      "Покажи приключенческие игры для PS5 с рейтингом от 3.5."
+    ]
+  },
+  "event_finder_find_upcoming": {
+    "when_to_use": "Use this tool to search for upcoming events of a specific genre within a defined geographic location and time frame.",
+    "examples_en": [
+      "What music festivals are happening in Austin, TX over the next week?",
+      "Find any art exhibitions in Chicago, IL for the next 3 days.",
+      "Are there any sports events in Los Angeles, CA in the next 10 days?"
+    ],
+    "examples_ru": [
+      "Какие музыкальные фестивали пройдут в Остине, Техас, на следующей неделе?",
+      "Найди выставки искусства в Чикаго, Иллинойс, на ближайшие 3 дня.",
+      "Есть ли спортивные события в Лос-Анджелесе, Калифорния, в ближайшие 10 дней?"
+    ]
+  },
+  "math_hypot": {
+    "when_to_use": "Use this tool to calculate the Euclidean distance from the origin to a point defined by x, y, and optionally z coordinates.",
+    "examples_en": [
+      "What is the distance from the origin to the point (3, 4)?",
+      "Calculate the hypotenuse length for a triangle with legs of length 5 and 12.",
+      "Find the 3D distance from (0,0,0) to (1, 2, 2)."
+    ],
+    "examples_ru": [
+      "Каково расстояние от начала координат до точки (3, 4)?",
+      "Вычислите длину гипотенузы для треугольника с катетами 5 и 12.",
+      "Найдите расстояние в 3D от (0,0,0) до (1, 2, 2)."
+    ]
+  },
+  "calculate_discounted_cash_flow": {
+    "when_to_use": "Use this tool to calculate the present value of a bond's future cash flows based on its annual coupon payments, time period, discount rate, and optional face value.",
+    "examples_en": [
+      "What is the discounted cash flow for a bond with a $50 annual coupon over 5 years at a 4% discount rate?",
+      "Calculate the DCF for a bond paying $100 yearly for 10 years with a 6% discount rate and a face value of 1000.",
+      "I need to find the discounted cash flow for a bond with a $200 annual coupon, 3-year term, and 5% discount rate."
+    ],
+    "examples_ru": [
+      "Рассчитайте приведенную стоимость денежных потоков для облигации с годовым купоном 50 долларов на 5 лет при ставке дисконтирования 4%.",
+      "Вычислите DCF для облигации, выплачивающей 100 долларов ежегодно в течение 10 лет со ставкой дисконтирования 6% и номиналом 1000.",
+      "Мне нужно найти приведенную стоимость денежных потоков для облигации с годовым купоном 200 долларов, сроком 3 года и ставкой дисконтирования 5%."
+    ]
+  },
+  "get_sculpture_info": {
+    "when_to_use": "Use this tool to retrieve information about the most recent artwork created by a specific artist, optionally including a detailed description.",
+    "examples_en": [
+      "Find the latest sculpture by Michelangelo.",
+      "Get details on the newest piece by Auguste Rodin.",
+      "Show me the most recent artwork by Donatello with a full description."
+    ],
+    "examples_ru": [
+      "Найди последнюю скульптуру Микеланджело.",
+      "Получи информацию о новейшей работе Огюста Родена.",
+      "Покажи последнюю скульптуру Донателло с подробным описанием."
+    ]
+  },
+  "law_case_search": {
+    "when_to_use": "Use this tool to search for legal cases by specifying the subject matter, time period, jurisdiction, and geographic location.",
+    "examples_en": [
+      "Find federal court cases about environmental law from 2015 to 2020 in California.",
+      "I need to look up state-level contract disputes heard in New York between 2010 and 2012.",
+      "Search for Supreme Court cases regarding digital privacy in the federal system from 2018 to 2023."
+    ],
+    "examples_ru": [
+      "Найдите дела федерального суда по экологическому праву в Калифорнии за период с 2015 по 2020 год.",
+      "Мне нужно найти дела о договорных спорах в штате Нью-Йорк, рассмотренные в период с 2010 по 2012 год.",
+      "Поиск дел Верховного суда по вопросам цифровой конфиденциальности в федеральной системе с 2018 по 2023 год."
+    ]
+  },
+  "math_gcd": {
+    "when_to_use": "Use this tool to compute the greatest common divisor of two specific integers.",
+    "examples_en": [
+      "What is the greatest common divisor of 48 and 18?",
+      "Find the GCD for the numbers 100 and 25.",
+      "Calculate the greatest common divisor between 7 and 13."
+    ],
+    "examples_ru": [
+      "Каков наибольший общий делитель чисел 48 и 18?",
+      "Найдите НОД для чисел 100 и 25.",
+      "Вычислите наибольший общий делитель между 7 и 13."
+    ]
+  },
+  "calculate_BMI": {
+    "when_to_use": "Use this tool to compute the Body Mass Index (BMI) for a person when their weight in kilograms and height in meters are provided.",
+    "examples_en": [
+      "What is the BMI for someone who weighs 70 kg and is 1.75 meters tall?",
+      "Calculate the body mass index for a person with a weight of 85 kg and a height of 1.80 m.",
+      "I need to find the BMI for a patient weighing 60 kg and standing 1.65 m tall."
+    ],
+    "examples_ru": [
+      "Какой ИМТ у человека весом 70 кг и ростом 1.75 метра?",
+      "Рассчитай индекс массы тела для человека весом 85 кг и ростом 1.80 м.",
+      "Мне нужно узнать ИМТ для пациента весом 60 кг и ростом 1.65 м."
+    ]
+  },
+  "calculate_carbon_footprint": {
+    "when_to_use": "Use this tool to estimate an individual's total carbon footprint based on their daily driving distance, weekly meat consumption, annual trash weight, and yearly flight count.",
+    "examples_en": [
+      "How much carbon dioxide does my lifestyle produce if I drive 20 miles a day, eat meat 5 times a week, throw away 100 pounds of trash annually, and take 2 flights a year?",
+      "Calculate the environmental impact of my daily habits: 15 miles driving, 3 meat meals weekly, 50 pounds of trash, and no flights.",
+      "I want to know my carbon footprint given that I drive 30 miles daily, consume meat twice a week, generate 200 pounds of trash per year, and fly 4 times a year."
+    ],
+    "examples_ru": [
+      "Рассчитай углеродный след моего образа жизни: я езжу на машине 20 миль в день, ем мясо 5 раз в неделю, выбрасываю 100 фунтов мусора в год и совершаю 2 перелета в год.",
+      "Оцени экологический след моих привычек: 15 миль вождения, 3 мясных блюда в неделю, 50 фунтов мусора и ни одного перелета.",
+      "Мне нужно узнать мой углеродный след, учитывая, что я проезжаю 30 миль в день, ем мясо дважды в неделю, генерирую 200 фунтов мусора в год и летаю 4 раза в год."
+    ]
+  },
+  "calculate_probability": {
+    "when_to_use": "Use this tool to compute the probability of a specific event by providing the total number of possible outcomes and the number of favorable outcomes, with an option to specify the decimal precision of the result.",
+    "examples_en": [
+      "What is the chance of rolling a 6 on a standard die if there is 1 favorable outcome out of 6 total outcomes, rounded to two decimal places?",
+      "Calculate the probability of drawing an ace from a deck of 52 cards, rounded to 4 decimal places.",
+      "Find the probability of winning a lottery where there are 1000 tickets and I hold 5 winning tickets, rounded to 3 decimal places."
+    ],
+    "examples_ru": [
+      "Какова вероятность выпадения шестерки на кубике, если всего 6 исходов и 1 благоприятный, округлите до двух знаков после запятой?",
+      "Рассчитайте вероятность вытянуть туза из колоды в 52 карты, округлив результат до 4 знаков после запятой.",
+      "Найдите вероятность выигрыша в лотерее, где всего 1000 билетов и у меня 5 выигрышных, округлите до 3 знаков после запятой."
+    ]
+  },
+  "get_case_info": {
+    "when_to_use": "Use this tool to retrieve specific details about a legal case, such as victim or accused information, by providing the docket number, court location, and the desired type of case information.",
+    "examples_en": [
+      "I need to find out who the accused was in case number 12345 at the Superior Court.",
+      "Can you get the verdict details for docket 98765 heard in the District Court?",
+      "Please retrieve the victim information for case 54321 at the County Court."
+    ],
+    "examples_ru": [
+      "Мне нужно узнать имя обвиняемого по делу с номером 12345 в окружном суде.",
+      "Получите информацию о приговоре для дела 98765, рассмотренного в районном суде.",
+      "Пожалуйста, найдите данные о потерпевшем по делу 54321 в окружном суде."
+    ]
+  },
+  "hotel_bookings_book_room": {
+    "when_to_use": "Use this tool when the user wants to reserve a hotel room by specifying the location, room type, check-in date, duration of stay, and number of rooms.",
+    "examples_en": [
+      "I need to book a king size room in Los Angeles, CA for two nights starting from 15-08-2023.",
+      "Please reserve one deluxe suite in New York, NY for a week beginning on 01-09-2023.",
+      "Book two queen size rooms in Chicago, IL for 3 nights starting 20-10-2023."
+    ],
+    "examples_ru": [
+      "Забронируйте номер с королевой кроватью в Лос-Анджелесе, Калифорния на два ночи с 15-08-2023.",
+      "Пожалуйста, забронируйте один люкс класса делюкс в Нью-Йорке на неделю, начиная с 01-09-2023.",
+      "Забронируйте два номера с двумя отдельными кроватями в Чикаго, Иллинойс на 3 ночи, начиная с 20-10-2023."
+    ]
+  },
+  "get_defense_ranking": {
+    "when_to_use": "Use this tool to retrieve the defensive performance rankings of NBA teams for a specific season, optionally limiting the results to the top N teams.",
+    "examples_en": [
+      "Show me the top 5 NBA teams with the best defense in the 2023 season.",
+      "What are the defensive rankings for the 2022 NBA season?",
+      "I need the list of the top 10 defensive teams from the 2021 season."
+    ],
+    "examples_ru": [
+      "Покажи топ-5 команд НБА с лучшей защитой в сезоне 2023 года.",
+      "Какие рейтинги защиты были в сезоне НБА 2022 года?",
+      "Мне нужен список из 10 лучших команд по защите за сезон 2021 года."
+    ]
+  },
+  "calculate_return_on_equity": {
+    "when_to_use": "Use this tool to calculate a company's return on equity (ROE) by providing its net income, shareholder's equity, and optionally the dividends paid.",
+    "examples_en": [
+      "What is the return on equity for a company with $500k net income, $2M in equity, and $100k in dividends?",
+      "Calculate the ROE given a net income of 1 million, equity of 5 million, and no dividends.",
+      "I need to find the return on equity using 200,000 net income, 1,500,000 shareholder equity, and 50,000 dividends paid."
+    ],
+    "examples_ru": [
+      "Рассчитайте рентабельность собственного капитала для компании с чистой прибылью 500 тысяч, собственным капиталом 2 миллиона и дивидендами 100 тысяч.",
+      "Вычислите ROE, если чистая прибыль составляет 1 миллион, а собственный капитал — 5 миллионов, дивиденды не выплачивались.",
+      "Найдите рентабельность собственного капитала, используя чистую прибыль 200 тысяч, собственный капитал 1,5 миллиона и выплаченные дивиденды 50 тысяч."
+    ]
+  },
+  "calculate_final_speed": {
+    "when_to_use": "Use this tool to calculate the final velocity of an object in free fall after a specific duration, assuming negligible air resistance and standard gravity.",
+    "examples_en": [
+      "What is the speed of a stone after it has been falling for 5 seconds?",
+      "Calculate the final velocity of a dropped ball after 3 seconds.",
+      "How fast is an object moving after falling for 10 seconds starting from rest?"
+    ],
+    "examples_ru": [
+      "Какова скорость камня через 5 секунд свободного падения?",
+      "Рассчитайте конечную скорость упавшего мяча через 3 секунды.",
+      "С какой скоростью движется объект после падения в течение 10 секунд, начиная с покоя?"
+    ]
+  },
+  "calculate_vehicle_emission": {
+    "when_to_use": "Use this tool to calculate the annual carbon emissions of a vehicle based on its type (gas, diesel, or EV) and annual mileage.",
+    "examples_en": [
+      "How much CO2 does a gasoline car produce in a year if it drives 15,000 miles?",
+      "Calculate the yearly emissions for an electric vehicle covering 12,000 miles.",
+      "What is the annual carbon footprint of a diesel truck that travels 20,000 miles?"
+    ],
+    "examples_ru": [
+      "Сколько CO2 выделяет бензиновый автомобиль за год при пробеге 15000 миль?",
+      "Рассчитайте годовой объем выбросов для электромобиля, проезжающего 12000 миль.",
+      "Каков годовой углеродный след дизельного грузовика, проезжающего 20000 миль?"
+    ]
+  },
+  "board_game_chess_get_top_players": {
+    "when_to_use": "Use this tool to retrieve a list of the highest-rated chess players located in a specific city, optionally filtered by a minimum rating threshold and a desired count of results.",
+    "examples_en": [
+      "Who are the top 5 chess players in New York?",
+      "Find the best chess players in London with a rating above 2000.",
+      "List the top 10 chess players in Berlin."
+    ],
+    "examples_ru": [
+      "Кто лучшие шахматисты в Москве?",
+      "Найди топ-5 шахматистов в Санкт-Петербурге с рейтингом выше 1800.",
+      "Покажи лучших шахматистов в Казани."
+    ]
+  },
+  "generate_law_contract": {
+    "when_to_use": "Use this tool to generate a customized legal contract by specifying the involved parties, the type of agreement, and the jurisdiction where it will be effective.",
+    "examples_en": [
+      "Draft a non-disclosure agreement between TechCorp and DataInc for use in California.",
+      "Create a residential lease contract for a property in New York involving John Doe and Jane Smith.",
+      "Generate a service agreement between a freelance designer and a client based in London."
+    ],
+    "examples_ru": [
+      "Составьте договор аренды квартиры в Москве между Иваном Петровым и ООО 'Риелтор'.",
+      "Сгенерируйте соглашение о неразглашении между двумя компаниями в Санкт-Петербурге.",
+      "Подготовьте контракт на оказание услуг между фрилансером и заказчиком в Новосибирске."
+    ]
+  },
+  "map_routing_fastest_route": {
+    "when_to_use": "Use this tool to calculate the most time-efficient path between two specific locations, with an optional parameter to exclude toll roads from the route.",
+    "examples_en": [
+      "What is the quickest way to get from downtown to the airport?",
+      "Find the fastest route to the city center, but please avoid any toll roads.",
+      "I need to drive from New York to Boston as quickly as possible."
+    ],
+    "examples_ru": [
+      "Какой самый быстрый маршрут из центра города в аэропорт?",
+      "Построй самый быстрый путь до центра, но избегай платных дорог.",
+      "Мне нужно добраться из Нью-Йорка в Бостон максимально быстро."
+    ]
+  },
+  "biology_get_cell_info": {
+    "when_to_use": "Use this tool to retrieve structural and functional details about a specific type of cell, with an option to request a comprehensive description.",
+    "examples_en": [
+      "What are the main components of a neuron?",
+      "Give me a detailed overview of how a red blood cell functions.",
+      "Tell me about the structure of a plant cell."
+    ],
+    "examples_ru": [
+      "Какова структура нейрона?",
+      "Подробно опиши функцию эритроцита.",
+      "Расскажи о строении растительной клетки."
+    ]
+  },
+  "history_eu_fetch_events": {
+    "when_to_use": "Use this tool to retrieve significant historical events in Europe filtered by a specific century, geographic region, and event category.",
+    "examples_en": [
+      "What major cultural events happened in Western Europe during the 18th century?",
+      "List the wars that took place in Eastern Europe in the 19th century.",
+      "I need to know about scientific advancements in Southern Europe during the 16th century."
+    ],
+    "examples_ru": [
+      "Какие крупные культурные события произошли в Западной Европе в 18 веке?",
+      "Перечисли войны, которые происходили в Восточной Европе в 19 веке.",
+      "Мне нужно узнать о научных достижениях в Южной Европе в 16 веке."
+    ]
+  },
+  "monopoly_odds_calculator": {
+    "when_to_use": "Use this tool to calculate the probability of rolling a specific sum with a given number of dice, particularly for board games like Monopoly.",
+    "examples_en": [
+      "What are the odds of rolling a 7 with two standard dice?",
+      "Calculate the probability of getting a sum of 10 when rolling three six-sided dice.",
+      "I need to know the chance of rolling a 12 with two dice in Monopoly."
+    ],
+    "examples_ru": [
+      "Какова вероятность выпадения суммы 7 при броске двух кубиков?",
+      "Рассчитай шанс получить 10 очков, бросая три шестигранных кубика.",
+      "Нужно узнать вероятность выпадения двойки на одном кубике."
+    ]
+  },
+  "lawsuit_search": {
+    "when_to_use": "Use this tool to retrieve a list of all lawsuits involving a specific entity within a defined county and state jurisdiction.",
+    "examples_en": [
+      "Find all lawsuits against Acme Corp in Los Angeles County, California.",
+      "Search for legal cases involving John Doe in Cook County, Illinois.",
+      "List any lawsuits filed by TechStart Inc in Travis County, Texas."
+    ],
+    "examples_ru": [
+      "Найдите все судебные иски против компании Acme Corp в округе Лос-Анджелес, Калифорния.",
+      "Ищите дела, в которых участвует Джон Доу в округе Кук, Иллинойс.",
+      "Список всех исков, поданных компанией TechStart Inc в округе Трэвис, Техас."
+    ]
+  },
+  "get_discoverer": {
+    "when_to_use": "Use this tool to identify the individual or team responsible for a specific scientific discovery, optionally retrieving biographical details like birth date and nationality.",
+    "examples_en": [
+      "Who discovered penicillin?",
+      "Find out who made the discovery of the structure of DNA and give me their birth date.",
+      "I need to know the discoverer of the neutron with full details."
+    ],
+    "examples_ru": [
+      "Кто открыл пенициллин?",
+      "Узнай, кто открыл структуру ДНК, и предоставь дату его рождения.",
+      "Мне нужно узнать, кто открыл нейтрон, с подробной информацией."
+    ]
+  },
+  "cellbio_get_proteins": {
+    "when_to_use": "Use this tool to retrieve a list of proteins located within a specific cell compartment, optionally including brief descriptions for each protein.",
+    "examples_en": [
+      "List all proteins found in the mitochondria.",
+      "Show me the proteins in the nucleus with their descriptions.",
+      "Get the protein list for the cytoplasm without descriptions."
+    ],
+    "examples_ru": [
+      "Получить список белков, находящихся в митохондриях.",
+      "Покажи белки ядра с кратким описанием.",
+      "Список белков цитоплазмы без описаний."
+    ]
+  },
+  "calculate_compounded_interest": {
+    "when_to_use": "Use this tool to calculate the future value of an investment or loan based on an initial principal, annual interest rate, duration, and compounding frequency.",
+    "examples_en": [
+      "How much will $10,000 grow to in 5 years at a 5% annual rate compounded monthly?",
+      "Calculate the total amount after 10 years for a $5,000 deposit with a 3% interest rate compounded daily.",
+      "I need to know the final balance of a $1,000 investment over 2 years with a 4% rate compounded quarterly."
+    ],
+    "examples_ru": [
+      "Сколько составит сумма вклада через 5 лет, если положить 10000 долларов под 5% годовых с ежемесячной капитализацией?",
+      "Рассчитайте итоговую сумму для депозита в 5000 долларов на 10 лет под 3% годовых с ежедневной капитализацией.",
+      "Какой будет баланс через 2 года для инвестиции в 1000 долларов под 4% годовых с квартальной капитализацией?"
+    ]
+  },
+  "us_history_get_president": {
+    "when_to_use": "Use this tool to identify which U.S. president was in office during a specific historical event or year.",
+    "examples_en": [
+      "Who was the president when the Louisiana Purchase happened?",
+      "Which US president was in power in 1969?",
+      "Find out who was the president during the signing of the Declaration of Independence."
+    ],
+    "examples_ru": [
+      "Кто был президентом США во время покупки Луизианы?",
+      "Какой президент находился у власти в 1969 году?",
+      "Узнайте, кто был президентом во время подписания Декларации независимости."
+    ]
+  },
+  "music_theory_key_signature": {
+    "when_to_use": "Use this tool to determine the number and type of sharps or flats in the key signature for a specified major or minor musical scale.",
+    "examples_en": [
+      "What is the key signature for C major?",
+      "Show me the key signature for A minor.",
+      "How many sharps are in the key signature of G major?"
+    ],
+    "examples_ru": [
+      "Какая тональность у до мажора?",
+      "Покажи ключ для ля минора.",
+      "Сколько диезов в тональности соль мажор?"
+    ]
+  },
+  "calculate_shortest_distance": {
+    "when_to_use": "Use this tool to determine the shortest driving distance between a specific starting point and destination, optionally specifying a route preference such as 'Shortest' or 'Scenic'.",
+    "examples_en": [
+      "What is the driving distance from New York City to Boston?",
+      "Calculate the shortest route distance between London and Manchester.",
+      "Find the driving distance from Paris to Lyon with a scenic route preference."
+    ],
+    "examples_ru": [
+      "Каково расстояние по дороге от Москвы до Санкт-Петербурга?",
+      "Рассчитайте кратчайшее расстояние между двумя точками: Берлин и Мюнхен.",
+      "Найдите расстояние для поездки из Рима в Неаполь, предпочитая живописный маршрут."
+    ]
+  },
+  "whole_foods_check_price": {
+    "when_to_use": "Use this tool to retrieve current pricing information for specific grocery items at a designated Whole Foods Market location.",
+    "examples_en": [
+      "How much does a gallon of organic milk cost at the Whole Foods on 5th Avenue?",
+      "Can you check the price of avocados and sourdough bread at the downtown Whole Foods?",
+      "I need to know the cost of a rotisserie chicken at the Whole Foods near the airport."
+    ],
+    "examples_ru": [
+      "Сколько стоит галлон органического молока в Whole Foods на Пятой авеню?",
+      "Проверь цены на авокадо и хлеб на закваске в Whole Foods в центре города.",
+      "Узнай стоимость курицы гриль в Whole Foods рядом с аэропортом."
+    ]
+  },
+  "building_get_dimensions": {
+    "when_to_use": "Use this tool to retrieve the physical dimensions of a specific building when the user provides the building's name and optionally specifies the desired unit of measurement.",
+    "examples_en": [
+      "What are the dimensions of the Empire State Building?",
+      "How big is the Sydney Opera House in feet?",
+      "Get the size of the Eiffel Tower in meters."
+    ],
+    "examples_ru": [
+      "Каковы размеры Эйфелевой башни?",
+      "Какой размер у Большого театра в футах?",
+      "Узнайте габариты Кремля в метрах."
+    ]
+  },
+  "calculate_magnetic_field_strength": {
+    "when_to_use": "Use this tool to calculate the magnetic field strength at a specific perpendicular distance from a long straight wire carrying a known electric current, optionally specifying the medium's permeability.",
+    "examples_en": [
+      "What is the magnetic field strength 5 cm away from a wire carrying 10 Amps in a vacuum?",
+      "Calculate the magnetic field at a distance of 0.1 meters from a cable with 5 Amperes current.",
+      "Find the magnetic field intensity at 2 meters from a wire with 20A current using standard vacuum permeability."
+    ],
+    "examples_ru": [
+      "Вычислите напряженность магнитного поля на расстоянии 5 см от провода с током 10 Ампер в вакууме.",
+      "Рассчитайте магнитное поле на расстоянии 0,1 метра от кабеля с током 5 Ампер.",
+      "Найдите напряженность магнитного поля на расстоянии 2 метров от провода с током 20 А, используя стандартную магнитную проницаемость вакуума."
+    ]
+  },
+  "player_statistic": {
+    "when_to_use": "Use this tool to retrieve detailed statistical data for a specific player for a given year, optionally filtered by their team.",
+    "examples_en": [
+      "Show me the stats for LeBron James in 2020.",
+      "What were Stephen Curry's numbers during the 2016 season?",
+      "I need the 2019 statistics for Kevin Durant while he was on the Warriors."
+    ],
+    "examples_ru": [
+      "Покажи статистику Леброна Джеймса за 2020 год.",
+      "Какие были показатели Стивена Карри в сезоне 2016 года?",
+      "Мне нужна статистика Кевина Дюранта за 2019 год в составе Уорриорз."
+    ]
+  },
+  "get_recipe": {
+    "when_to_use": "Use this tool when a user requests the ingredients and step-by-step preparation instructions for a specific dish, optionally filtered by dietary preferences such as vegan or gluten-free.",
+    "examples_en": [
+      "How do I make a classic chocolate cake?",
+      "Find me a vegan lasagna recipe.",
+      "What are the steps to prepare gluten-free pancakes?"
+    ],
+    "examples_ru": [
+      "Как приготовить классический шоколадный торт?",
+      "Найди рецепт веганской лазаньи.",
+      "Какие шаги нужны для приготовления безглютеновых панкейков?"
+    ]
+  },
+  "cooking_conversion_convert": {
+    "when_to_use": "Use this tool to convert cooking measurements between different units, such as converting cups to grams or teaspoons to milliliters for a specific ingredient.",
+    "examples_en": [
+      "How many grams are in one cup of flour?",
+      "Convert 2 tablespoons of olive oil to milliliters.",
+      "What is 500 milliliters in cups for water?"
+    ],
+    "examples_ru": [
+      "Сколько граммов в одном стакане муки?",
+      "Переведи 2 столовые ложки оливкового масла в миллилитры.",
+      "Сколько это стаканов в 500 миллилитрах воды?"
+    ]
+  },
+  "maps_get_distance_duration": {
+    "when_to_use": "Use this tool to calculate the driving distance and estimated travel time between two specific locations, optionally factoring in current traffic conditions.",
+    "examples_en": [
+      "How long will it take to drive from New York to Boston?",
+      "What is the distance and time for a car trip from London Heathrow to Central London?",
+      "Can you tell me the driving duration from my current location to the nearest grocery store with traffic included?"
+    ],
+    "examples_ru": [
+      "Сколько времени займет поездка на машине из Москвы в Санкт-Петербург?",
+      "Каково расстояние и время в пути от аэропорта Шереметьево до центра Москвы?",
+      "Рассчитай время поездки на авто из точки А в точку Б с учетом пробок."
+    ]
+  },
+  "geo_distance_calculate": {
+    "when_to_use": "Use this tool to calculate the geographic distance between two specific locations identified by their city and state, optionally specifying the output unit as miles or kilometers.",
+    "examples_en": [
+      "How far is it from New York, NY to Los Angeles, CA in kilometers?",
+      "Calculate the distance between Chicago, IL and Houston, TX.",
+      "What is the mileage from Seattle, WA to Portland, OR?"
+    ],
+    "examples_ru": [
+      "Каково расстояние между Москвой и Санкт-Петербургом в километрах?",
+      "Посчитай расстояние от Нью-Йорка, NY до Лос-Анджелеса, CA в милях.",
+      "Насколько далеко от Чикаго, IL до Бостона, MA?"
+    ]
+  },
+  "requests_get__v7": {
+    "when_to_use": "Use this tool to fetch weather data from the Open-Meteo API by sending a GET request to a specified URL with optional configuration for headers, parameters, authentication, and connection settings.",
+    "examples_en": [
+      "What is the current temperature in Berlin?",
+      "Get the weather forecast for Tokyo for the next three days.",
+      "Retrieve wind speed data for London using the Open-Meteo API."
+    ],
+    "examples_ru": [
+      "Какая сейчас температура в Берлине?",
+      "Получи прогноз погоды в Токио на ближайшие три дня.",
+      "Извлеки данные о скорости ветра в Лондоне через API Open-Meteo."
+    ]
+  },
+  "city_distance_find_shortest": {
+    "when_to_use": "Use this tool to calculate the shortest travel distance between two specific cities using public transportation, with options to specify the mode of transport and whether transfers are permitted.",
+    "examples_en": [
+      "What is the shortest distance by bus from Paris to London?",
+      "Find the shortest public transport route distance between Berlin and Munich, allowing for transfers.",
+      "Calculate the shortest distance from Tokyo to Osaka using the train."
+    ],
+    "examples_ru": [
+      "Каково кратчайшее расстояние на автобусе от Москвы до Санкт-Петербурга?",
+      "Найдите кратчайшее расстояние на общественном транспорте между Берлином и Мюнхеном с возможностью пересадки.",
+      "Рассчитайте кратчайшее расстояние от Токио до Осаки на поезде."
+    ]
+  },
+  "get_team_rank": {
+    "when_to_use": "Use this tool to retrieve the current or historical ranking position of a specific sports team within a given league and season, optionally distinguishing between regular season and playoff standings.",
+    "examples_en": [
+      "What is the current standing of the Lakers in the NBA regular season?",
+      "Show me the playoff rankings for the Manchester United team in the Premier League for the 2023 season.",
+      "Where does the Chicago Bulls rank in the NBA league standings for the 2022 regular season?"
+    ],
+    "examples_ru": [
+      "Какова текущая позиция команды Лейкерс в регулярном чемпионате НБА?",
+      "Покажи рейтинги плей-офф для команды Манчестер Юнайтед в Премьер-лиге за сезон 2023 года.",
+      "На каком месте находится команда Чикаго Буллз в турнирной таблице НБА за регулярный сезон 2022 года?"
+    ]
+  },
+  "calculate_bmi": {
+    "when_to_use": "Use this tool to compute a person's Body Mass Index (BMI) when provided with their weight and height, optionally specifying the measurement system.",
+    "examples_en": [
+      "What is the BMI for someone who weighs 70 kg and is 175 cm tall?",
+      "Calculate the body mass index using 150 pounds and 5 feet 9 inches.",
+      "I need to know the BMI for a person with a weight of 80 kg and height of 180 cm."
+    ],
+    "examples_ru": [
+      "Рассчитай ИМТ для человека весом 70 кг и ростом 175 см.",
+      "Какой индекс массы тела у человека весом 80 кг и ростом 180 см?",
+      "Вычисли BMI для веса 150 фунтов и роста 5 футов 9 дюймов."
+    ]
+  },
+  "Buses_3_FindBus": {
+    "when_to_use": "Use this tool to search for available bus itineraries between two specific cities on a given date, optionally filtering by the number of passengers and the route category (direct or one-stop).",
+    "examples_en": [
+      "Find me a bus from San Francisco, CA to Los Angeles, CA on 04/25/2023 for 2 passengers.",
+      "I need a direct bus route from New York, NY to Boston, MA for 4 people on 05/10/2023.",
+      "Search for one-stop buses from Chicago, IL to Detroit, MI on 06/15/2023 for 1 passenger."
+    ],
+    "examples_ru": [
+      "Найди автобус из Сан-Франциско, Калифорния в Лос-Анджелес, Калифорния на 25.04.2023 для 2 пассажиров.",
+      "Мне нужен прямой рейс из Нью-Йорка, Нью-Йорк в Бостон, Массачусетс на 10.05.2023 для 4 человек.",
+      "Ищу автобус с одной остановкой из Чикаго, Иллинойс в Детройт, Мичиган на 15.06.2023 для 1 пассажира."
+    ]
+  },
+  "determine_body_mass_index": {
+    "when_to_use": "Use this tool to calculate a person's Body Mass Index (BMI) when provided with their weight in kilograms and height in meters.",
+    "examples_en": [
+      "What is the BMI for someone who weighs 70 kg and is 1.75 meters tall?",
+      "Calculate the body mass index for a person with a weight of 85 kg and a height of 1.80 m.",
+      "I need to know the BMI for a weight of 60 kg and height of 1.65 m."
+    ],
+    "examples_ru": [
+      "Какой индекс массы тела у человека весом 70 кг и ростом 1.75 метра?",
+      "Рассчитайте ИМТ для человека весом 85 кг и ростом 1.80 м.",
+      "Мне нужно узнать ИМТ при весе 60 кг и росте 1.65 м."
+    ]
+  },
+  "get_response": {
+    "when_to_use": "Use this tool to fetch data or content from a specific web address via an HTTP GET request, optionally specifying a timeout, custom headers, or a user intent category.",
+    "examples_en": [
+      "Can you pull the latest news from example.com?",
+      "Fetch the JSON data from https://api.example.com/users with a 10-second timeout.",
+      "Get the response from the support page at https://help.site.com with the intent set to 'support'."
+    ],
+    "examples_ru": [
+      "Получи данные с сайта example.com через GET-запрос.",
+      "Загрузи информацию с https://api.example.com/data, установив таймаут 5 секунд.",
+      "Сделай запрос на страницу помощи по адресу https://help.site.com с намерением 'support'."
+    ]
+  },
+  "requests_get__v8": {
+    "when_to_use": "Use this tool to perform HTTP GET requests to retrieve data from a specified URL, supporting advanced configurations such as custom headers, query parameters, authentication, SSL verification, and proxy settings.",
+    "examples_en": [
+      "Fetch the latest news articles from the API endpoint at https://api.example.com/news.",
+      "Retrieve the user profile data for ID 12345, ensuring that the request includes an authorization header and follows any redirects.",
+      "Get the content of https://secure-data.com/report.pdf using a specific proxy server and verifying the SSL certificate."
+    ],
+    "examples_ru": [
+      "Получите данные с веб-страницы по адресу https://example.com/data, используя указанные заголовки запроса.",
+      "Запросите информацию о погоде через API, добавив параметры поиска в URL и установив тайм-аут в 5 секунд.",
+      "Скачайте файл с защищенного сервера, используя учетные данные для аутентификации и игнорируя проверку SSL-сертификата."
+    ]
+  },
+  "Hotels_4_ReserveHotel": {
+    "when_to_use": "Use this tool to book hotel accommodations when the user provides specific details such as the hotel name, location, check-in date, duration of stay, and number of rooms.",
+    "examples_en": [
+      "I need to book a room at the Grand Hotel in New York, NY for 3 nights starting on 2023-12-01.",
+      "Please reserve two rooms at the Beachside Resort in Miami, FL from 2024-07-10 for a week.",
+      "Book a single room at the City Center Inn in Chicago, IL for 2 nights beginning tomorrow."
+    ],
+    "examples_ru": [
+      "Забронируйте номер в отеле 'Москва Сити' в Москве на 3 ночи с 15 января 2024 года.",
+      "Мне нужно забронировать два номера в отеле на побережье в Сочи с 10 по 15 июля 2024 года.",
+      "Пожалуйста, забронируйте один номер в гостинице 'Центральная' в Санкт-Петербурге на 2 ночи, начиная с 1 марта 2024 года."
+    ]
+  },
+  "product_list_retrieve": {
+    "when_to_use": "Use this tool to retrieve a list of product names from the xVG catalog, optionally filtering by category, availability, sort order, and limiting the number of results.",
+    "examples_en": [
+      "Show me all the electronics products that are currently in stock.",
+      "I need a list of the first 10 books sorted in descending order.",
+      "Retrieve all available household items without any specific sorting."
+    ],
+    "examples_ru": [
+      "Покажи мне все товары категории электроника, которые есть в наличии.",
+      "Мне нужен список из первых 10 книг, отсортированных по убыванию.",
+      "Получи все доступные товары для дома без какой-либо конкретной сортировки."
+    ]
+  },
+  "get_business_unit_mapping": {
+    "when_to_use": "Use this tool when you need to retrieve the complete list of all business units and their corresponding names to resolve IDs to names or verify the existence of a business unit.",
+    "examples_en": [
+      "What are all the business units in the system?",
+      "I need a full list of business unit IDs and their names.",
+      "Can you show me the mapping between business unit IDs and their display names?"
+    ],
+    "examples_ru": [
+      "Какие все бизнес-единицы существуют в системе?",
+      "Мне нужен полный список идентификаторов бизнес-единиц и их названий.",
+      "Покажи соответствие между ID бизнес-единиц и их названиями."
+    ]
+  },
+  "product_selector_get_products": {
+    "when_to_use": "Use this tool to retrieve a list of products for the SLA Dashboard or Patch Self Service, filtering by 'all', 'user', or 'anchor' status.",
+    "examples_en": [
+      "Show me all available products for the dashboard.",
+      "I need to see only the products associated with my user account.",
+      "Retrieve the anchor products for the patch self-service module."
+    ],
+    "examples_ru": [
+      "Покажи все доступные продукты для панели управления.",
+      "Мне нужно увидеть только продукты, связанные с моей учетной записью.",
+      "Получить якорные продукты для модуля самостоятельного обслуживания патчей."
+    ]
+  },
+  "Hotels_4_SearchHotel": {
+    "when_to_use": "Use this tool to search for hotel accommodations in a specific city and state/country, filtering by star rating, smoking policy, and the number of rooms needed.",
+    "examples_en": [
+      "Find me a 4-star hotel in Paris, France that allows smoking and has 2 rooms.",
+      "I need to book a place to stay in New York, NY for 3 rooms, smoking is not allowed, and I don't care about the star rating.",
+      "Search for hotels in London, UK with a 5-star rating, non-smoking, for 1 room."
+    ],
+    "examples_ru": [
+      "Найдите отель в Париже, Франция на 4 звезды, где разрешено курение, на 2 номера.",
+      "Мне нужно жилье в Нью-Йорке, США на 3 номера, без курения, рейтинг не важен.",
+      "Ищу отели в Лондоне, Великобритания с рейтингом 5 звезд, некурящие, на 1 номер."
+    ]
+  },
+  "product_volume_get_active_branches": {
+    "when_to_use": "Use this tool to retrieve a list of active product branches for a specific CRM product ID within a defined date range or recent day count.",
+    "examples_en": [
+      "Show me the active branches for product ID 12345 over the last 30 days.",
+      "I need to find which branches are active for product 98765 between 2023-01-01 and 2023-12-31.",
+      "Get the active volume branches for product ID 54321 for the past week."
+    ],
+    "examples_ru": [
+      "Покажите активные ветки для продукта с ID 12345 за последние 30 дней.",
+      "Мне нужно узнать, какие ветки активны для продукта 98765 в период с 2023-01-01 по 2023-12-31.",
+      "Получите активные ветки объема для продукта с ID 54321 за последнюю неделю."
+    ]
+  },
+  "open_asset": {
+    "when_to_use": "Use this tool to open a specific 3D asset by its exact name, optionally targeting specific regions within that asset or all regions, when the user requests to view, select, or navigate to a model.",
+    "examples_en": [
+      "Open the MV32 - LightModel asset for me.",
+      "I want to fly to the FPSO Model Test and see the Engine Room.",
+      "Select the MV32 - Clone Romario and show me all its regions."
+    ],
+    "examples_ru": [
+      "Открой модель MV32 - LightModel.",
+      "Перейди к FPSO Model Test и покажи мне машинное отделение.",
+      "Выбери MV32 - Clone Romario и открой все его регионы."
+    ]
+  },
+  "sce_api_get_products": {
+    "when_to_use": "Use this tool to retrieve a list of products that have Service Level Agreement (SLA) metrics tracking enabled, filtering by all products, user-specific products, or anchor products.",
+    "examples_en": [
+      "Show me all products that are currently tracking SLA metrics.",
+      "List only the products assigned to me that have SLA enabled.",
+      "I need to see the list of anchor products with SLA tracking turned on."
+    ],
+    "examples_ru": [
+      "Покажи все продукты, для которых включен мониторинг метрик SLA.",
+      "Выведи список только тех продуктов, которые назначены мне и имеют включенный SLA.",
+      "Мне нужен список якорных продуктов с активным отслеживанием SLA."
+    ]
+  },
+  "detail_project": {
+    "when_to_use": "Use this tool to retrieve specific information about a project Adriel is working on, such as its name, status, and start date, by providing the project name and optional filters.",
+    "examples_en": [
+      "What are the details for the e-commerce-website project?",
+      "Check the status and start date for the car-rental project.",
+      "I need to know if the turing-machine project is still active and when it began."
+    ],
+    "examples_ru": [
+      "Какие детали у проекта e-commerce-website?",
+      "Проверь статус и дату начала проекта car-rental.",
+      "Мне нужно узнать, активен ли проект turing-machine и когда он начался."
+    ]
+  },
+  "Buses_3_BuyBusTicket": {
+    "when_to_use": "Use this tool when the user wants to purchase bus tickets for a specific route, date, time, and number of passengers, potentially including extra luggage.",
+    "examples_en": [
+      "I need to buy two bus tickets from Berkeley, CA to New York, NY leaving on 2023-04-15 at 14:00.",
+      "Please purchase a ticket for one person traveling from Los Angeles, CA to Chicago, IL on 2023-05-20 at 09:30 with extra luggage.",
+      "Book three bus seats from San Francisco, CA to Seattle, WA for June 1st, 2023 at 18:00."
+    ],
+    "examples_ru": [
+      "Мне нужно купить два билета на автобус из Беркли, Калифорния в Нью-Йорк, Нью-Йорк, отправляющийся 15 апреля 2023 года в 14:00.",
+      "Пожалуйста, оформите билет для одного человека из Лос-Анджелеса, Калифорния в Чикаго, Иллинойс на 20 мая 2023 года в 09:30 с дополнительным багажом.",
+      "Забронируйте три места в автобусе из Сан-Франциско, Калифорния в Сиэтл, Вашингтон на 1 июня 2023 года в 18:00."
+    ]
+  },
+  "help_display": {
+    "when_to_use": "Use this tool to retrieve usage instructions, command syntax, or detailed documentation for specific commands or all available commands within the application.",
+    "examples_en": [
+      "Show me the help documentation for the login command.",
+      "Display a summary of all available commands.",
+      "I need detailed information about how to use the export feature."
+    ],
+    "examples_ru": [
+      "Покажи справку по команде login.",
+      "Выведи краткий список всех доступных команд.",
+      "Мне нужна подробная информация о том, как использовать функцию экспорта."
+    ]
+  },
+  "get_current_weather__v4": {
+    "when_to_use": "Use this tool to retrieve the current weather conditions, including temperature and other metrics, for a specific city and state or country, with the option to specify the temperature unit.",
+    "examples_en": [
+      "What is the current weather in New York, NY?",
+      "Check the weather for London, UK in celsius.",
+      "Get me the current temperature in Tokyo, Japan using fahrenheit."
+    ],
+    "examples_ru": [
+      "Какая сейчас погода в Нью-Йорке, штат Нью-Йорк?",
+      "Узнай погоду в Лондоне, Великобритания в градусах Цельсия.",
+      "Какая текущая температура в Токио, Япония в Фаренгейтах?"
+    ]
+  },
+  "sce_api_get_product_information": {
+    "when_to_use": "Use this tool to retrieve specific details about a Synopsys product by providing its CRM ID and requesting particular fields such as name, version, or status.",
+    "examples_en": [
+      "What is the current version and status of the product with CRM ID 12345?",
+      "I need to check the name and license status for product ID 67890.",
+      "Retrieve all available information for the Synopsys product identified by CRM ID 11223."
+    ],
+    "examples_ru": [
+      "Какая текущая версия и статус у продукта с CRM ID 12345?",
+      "Мне нужно узнать название и статус лицензии для продукта с ID 67890.",
+      "Получите всю доступную информацию о продукте Synopsys с CRM ID 11223."
+    ]
+  },
+  "contact": {
+    "when_to_use": "Use this tool to retrieve the phone number and email address for a specific individual named Adriel.",
+    "examples_en": [
+      "What is Adriel's phone number?",
+      "Can you find the email address for Adriel?",
+      "I need the contact information for Adriel."
+    ],
+    "examples_ru": [
+      "Какой номер телефона у Адриеля?",
+      "Найди email Адриеля.",
+      "Мне нужна контактная информация Адриеля."
+    ]
+  },
+  "detail_experience_and_education": {
+    "when_to_use": "Use this tool to retrieve specific details about Adriel's professional experiences or educational background, such as internships, freelance work, or academic qualifications.",
+    "examples_en": [
+      "What are the details of Adriel's internship at Universitas Sebelas Maret?",
+      "Can you tell me about Adriel's freelance work at Pingfest?",
+      "I need information on Adriel's education at Universitas Sebelas Maret."
+    ],
+    "examples_ru": [
+      "Какие подробности о стажировке Адриела в Университете Себелас Марет?",
+      "Расскажи о фриланс-работе Адриела в Pingfest.",
+      "Какая информация есть об образовании Адриела в Университете Себелас Марет?"
+    ]
+  },
+  "uber_eat_order": {
+    "when_to_use": "Use this tool when the user wants to place a food delivery order through Uber Eats by specifying the restaurant name, the specific food items, and their quantities.",
+    "examples_en": [
+      "I'd like to order a large pepperoni pizza and two cokes from Domino's.",
+      "Please place an order for three sushi rolls and one miso soup from Sushi Zen.",
+      "Can you order a cheeseburger and fries from McDonald's for me?"
+    ],
+    "examples_ru": [
+      "Я хочу заказать большую пиццу с пепперони и два кока-колы из Domino's.",
+      "Пожалуйста, оформите заказ на три ролла суши и один суп мисо из Sushi Zen.",
+      "Можешь заказать мне бургер с сыром и картошку фри из McDonald's?"
+    ]
+  },
+  "cookbook_search_recipe": {
+    "when_to_use": "Use this tool when the user wants to find cooking recipes by searching for specific keywords in titles or ingredients, optionally filtering by a specific cuisine type and limiting the number of results.",
+    "examples_en": [
+      "Find me some easy Italian pasta recipes.",
+      "Search for chicken curry dishes from Indian cuisine.",
+      "Show me up to 5 Mexican recipes that include avocado."
+    ],
+    "examples_ru": [
+      "Найди простые рецепты итальянской пасты.",
+      "Ищи блюда из курицы в индийской кухне.",
+      "Покажи до 5 мексиканских рецептов с авокадо."
+    ]
+  },
+  "list_projects": {
+    "when_to_use": "Use this tool to retrieve a list of projects associated with a specific user, with options to filter by completion status and sort order.",
+    "examples_en": [
+      "Show me all the projects Adriel is currently working on.",
+      "List Adriel's projects including the ones that are finished, sorted from newest to oldest.",
+      "Get a list of Adriel's active projects in ascending order."
+    ],
+    "examples_ru": [
+      "Покажи все проекты, над которыми сейчас работает Адриэль.",
+      "Список проектов Адриэля, включая завершенные, отсортированный по убыванию.",
+      "Получи список активных проектов Адриэля в порядке возрастания."
+    ]
+  },
+  "experiences_and_education": {
+    "when_to_use": "Use this tool to retrieve the professional history and academic background of a specific individual identified by their unique person ID, with optional filtering for experience duration and inclusion of specific data types.",
+    "examples_en": [
+      "Show me Adriel's resume details including his work history and degrees.",
+      "I need to check the educational background for person ID 12345.",
+      "Find professionals with at least 5 years of experience and list their qualifications."
+    ],
+    "examples_ru": [
+      "Покажи профессиональный опыт и образование Адреля.",
+      "Получи информацию об образовании для пользователя с ID 98765.",
+      "Найди кандидатов с опытом работы не менее 3 лет и их учебными достижениями."
+    ]
+  },
+  "get_tech_stack": {
+    "when_to_use": "Use this tool to retrieve the specific technologies, programming languages, frameworks, and optionally tools that an employee named Adriel has worked on, filtered by a specific date and employee ID.",
+    "examples_en": [
+      "What technologies did Adriel use in his projects as of January 15, 2023?",
+      "Show me the full tech stack for employee ID 12345, including development tools.",
+      "I need to know the programming languages and frameworks Adriel worked with on 2022-12-31."
+    ],
+    "examples_ru": [
+      "Какие технологии использовал Адриэль в своих проектах по состоянию на 15 января 2023 года?",
+      "Покажи полный стек технологий для сотрудника с ID 12345, включая инструменты разработки.",
+      "Мне нужно узнать языки программирования и фреймворки, с которыми работал Адриэль 31 декабря 2022 года."
+    ]
+  },
+  "OpenWeatherMap_get_current_weather": {
+    "when_to_use": "Use this tool to retrieve the current weather conditions, temperature, and other meteorological data for a specific city and country.",
+    "examples_en": [
+      "What is the current weather in Seoul, South Korea?",
+      "Check the temperature in London, UK using Celsius.",
+      "Get the weather report for New York, USA in Fahrenheit."
+    ],
+    "examples_ru": [
+      "Какая сейчас погода в Сеуле, Южная Корея?",
+      "Узнай температуру в Лондоне, Великобритания в Цельсиях.",
+      "Какая погода сейчас в Нью-Йорке, США?"
+    ]
+  },
+  "ControlAppliance_execute": {
+    "when_to_use": "Use this tool to control home appliances by sending commands like power on, start, or stop, or to check their current status and indoor environmental conditions.",
+    "examples_en": [
+      "Turn on the air conditioner in the living room.",
+      "Check the current status of the washing machine.",
+      "Stop the dryer in the utility room."
+    ],
+    "examples_ru": [
+      "Включи кондиционер в гостиной.",
+      "Проверь текущее состояние стиральной машины.",
+      "Останови сушилку в подсобной комнате."
+    ]
+  },
+  "weather_forecast": {
+    "when_to_use": "Use this tool to retrieve detailed weather forecasts, including temperature, precipitation, wind, and humidity, for a specific location and date.",
+    "examples_en": [
+      "What is the weather forecast for London, UK on 2023-12-25?",
+      "Check the weather in San Francisco, CA for tomorrow with wind speed included.",
+      "Get the forecast for Tokyo, Japan on 2024-01-15 using Fahrenheit and include humidity."
+    ],
+    "examples_ru": [
+      "Какой прогноз погоды в Лондоне, Великобритания на 25 декабря 2023 года?",
+      "Узнайте погоду в Сан-Франциско, США на завтра с учетом скорости ветра.",
+      "Получите прогноз для Токио, Япония на 15 января 2024 года в Фаренгейте с влажностью."
+    ]
+  },
+  "HNA_NEWS_search": {
+    "when_to_use": "Use this tool to search for recent news articles by specifying a keyword, optional category, date range, sorting preference, and language.",
+    "examples_en": [
+      "Find me the latest news about artificial intelligence in the technology sector from last week.",
+      "Search for political news articles published between January 1, 2023, and January 31, 2023, sorted by relevance.",
+      "Get me sports news in Spanish sorted by date."
+    ],
+    "examples_ru": [
+      "Найди последние новости об искусственном интеллекте в категории технологий за последнюю неделю.",
+      "Поиск политических новостей, опубликованных с 1 января 2023 года по 31 января 2023 года, отсортированных по релевантности.",
+      "Получи спортивные новости на испанском языке, отсортированные по дате."
+    ]
+  },
+  "Hotels_2_SearchHouse": {
+    "when_to_use": "Use this tool to search for available houses in a specific city and state, filtering by the presence of laundry service, the number of adults, and a minimum review rating.",
+    "examples_en": [
+      "Find me a house in Berkeley, CA that has laundry service for 2 adults with a rating of at least 4.0.",
+      "I need to book a place in New York, NY for 5 people, but I don't care about the rating or laundry.",
+      "Search for houses in Austin, TX with no laundry service required for 1 adult."
+    ],
+    "examples_ru": [
+      "Найди дом в Беркли, Калифорния, с прачечной для 2 взрослых и рейтингом не ниже 4.0.",
+      "Мне нужно жилье в Нью-Йорке для 5 человек, рейтинг и наличие прачечной не важны.",
+      "Поищи дома в Остине, Техас, без прачечной для одного взрослого."
+    ]
+  },
+  "Trains_1_FindTrains": {
+    "when_to_use": "Use this tool to search for available train services between two specific cities on a given date for a specified number of passengers and fare class.",
+    "examples_en": [
+      "Find trains from New York to Los Angeles on 12/25/2023 for 2 adults in Business class.",
+      "I need to book a train ticket from Chicago to Miami for next Monday, 01/15/2024, for one person in Flexible class.",
+      "Search for train options from Boston to Washington DC on 03/10/2024 for 3 adults."
+    ],
+    "examples_ru": [
+      "Найди поезда из Нью-Йорка в Лос-Анджелес на 25.12.2023 для 2 взрослых в бизнес-классе.",
+      "Мне нужно найти билеты на поезд из Чикаго в Майами на 15.01.2024 на одного человека в гибком тарифе.",
+      "Поиск поездов из Бостона в Вашингтон на 10.03.2024 для 3 взрослых."
+    ]
+  },
+  "Hotels_2_BookHouse": {
+    "when_to_use": "Use this tool to book a residential house for a specific group of adults during a defined date range in a particular city and state.",
+    "examples_en": [
+      "I need to reserve a house in Berkeley, CA for two adults from October 1st to October 5th, 2023.",
+      "Book a place to stay in New York, NY for 4 people, checking in on 2023-12-20 and checking out on 2023-12-25.",
+      "Find a house in Austin, TX for a single adult staying from January 10, 2024 to January 15, 2024."
+    ],
+    "examples_ru": [
+      "Забронируйте дом в Беркли, Калифорния для двух взрослых с 1 по 5 октября 2023 года.",
+      "Зарезервируйте жилье в Нью-Йорке для 4 человек, заезд 20 декабря 2023 года, выезд 25 декабря 2023 года.",
+      "Найдите дом в Остине, Техас для одного человека на период с 10 января 2024 года по 15 января 2024 года."
+    ]
+  },
+  "Homes_2_FindHomeByArea": {
+    "when_to_use": "Use this tool to search for rental or purchase properties in a specific city, filtering by the number of bedrooms, bathrooms, garage availability, and in-unit laundry facilities.",
+    "examples_en": [
+      "Find me a 3-bedroom house to buy in Berkeley, CA with a garage.",
+      "I need to rent a 2-bed, 1-bath apartment in New York, NY that has in-unit laundry.",
+      "Search for properties for sale in Austin, TX with at least 4 bedrooms and 3 bathrooms."
+    ],
+    "examples_ru": [
+      "Найди дом на продажу в Беркли, Калифорния с гаражом и тремя спальнями.",
+      "Ищу квартиру в аренду в Нью-Йорке с одной спальней и стиральной машиной в单元е.",
+      "Посмотри варианты покупки в Остине, Техас с четырьмя спальнями и двумя ванными комнатами."
+    ]
+  },
+  "Trains_1_GetTrainTickets": {
+    "when_to_use": "Use this tool to book train tickets between two specific cities for a particular date and time, specifying the number of passengers, fare class, and optional trip protection.",
+    "examples_en": [
+      "I need to book a train ticket from Berkeley, CA to San Francisco, CA for tomorrow at 10:00 AM for two adults in Business class.",
+      "Please reserve seats on a train leaving New York, NY to Boston, MA on 2023-12-25 at 14:30 for one adult with trip protection in Flexible class.",
+      "Book a train journey from Chicago, IL to Detroit, MI for next Monday at 09:00 for three adults in Value class."
+    ],
+    "examples_ru": [
+      "Забронируйте билет на поезд из Беркли, Калифорния в Сан-Франциско, Калифорния на завтра в 10:00 на двух взрослых в бизнес-классе.",
+      "Пожалуйста, зарезервируйте места на поезде, отправляющемся из Нью-Йорка, Нью-Йорк в Бостон, Массачусетс 25 декабря 2023 года в 14:30 для одного взрослого с защитой поездки в гибком классе.",
+      "Забронируйте поезд из Чикаго, Иллинойс в Детройт, Мичиган на следующий понедельник в 09:00 на трех взрослых в эконом-классе."
+    ]
+  },
+  "Homes_2_ScheduleVisit": {
+    "when_to_use": "Use this tool to schedule a property tour for a specific apartment complex or house on a date provided in YYYY-MM-DD format.",
+    "examples_en": [
+      "I would like to book a viewing for the Sunset Apartments on 2023-11-15.",
+      "Can you arrange a visit to Green Valley Estate for next Tuesday, 2023-10-24?",
+      "Please schedule a tour of the Downtown Loft on 2023-12-01."
+    ],
+    "examples_ru": [
+      "Я хочу записаться на просмотр квартиры в ЖК 'Солнечный' на 15 ноября 2023 года.",
+      "Можно ли организовать визит в дом по адресу ул. Ленина 10 на 2023-10-24?",
+      "Запланируйте осмотр коттеджа 'Лесная поляна' на 1 декабря 2023 года."
+    ]
+  },
+  "inventory_management": {
+    "when_to_use": "Use this tool to check real-time stock levels, size and color availability, or verify bulk order quantities for specific products.",
+    "examples_en": [
+      "Do you have the blue shirt in size M in stock?",
+      "Check if we have 50 units of product ID 12345 available for a bulk order.",
+      "What is the current inventory status for product 9876 in red and black?"
+    ],
+    "examples_ru": [
+      "Есть ли в наличии синяя футболка размера M?",
+      "Проверьте наличие 100 единиц товара с ID 555 для оптового заказа.",
+      "Какой текущий остаток товара 123 в цвете красный?"
+    ]
+  },
+  "product_search": {
+    "when_to_use": "Use this tool to find products by filtering based on specific attributes such as category, color, or size.",
+    "examples_en": [
+      "Find me some red shirts in size medium.",
+      "Search for electronics that are blue.",
+      "I need to buy a large toy, can you help?"
+    ],
+    "examples_ru": [
+      "Найди мне красные футболки размера M.",
+      "Ищу электронику синего цвета.",
+      "Мне нужна большая игрушка, помоги найти."
+    ]
+  },
+  "weather_forecast__v2": {
+    "when_to_use": "Use this tool to retrieve detailed weather forecasts, including temperature, wind speed, and optional precipitation data, for a specific location and date range.",
+    "examples_en": [
+      "What will the weather be like in London, UK from 2023-10-01 to 2023-10-05 in Celsius?",
+      "Check the forecast for Berkeley, CA between 2023-11-15 and 2023-11-17 using Fahrenheit and include precipitation details.",
+      "Get the weather forecast for Paris, France from 2023-12-20 to 2023-12-22 with wind speed in km/h and no precipitation data."
+    ],
+    "examples_ru": [
+      "Какая будет погода в Берлине, Германия с 2023-09-01 по 2023-09-05 в градусах Цельсия?",
+      "Узнай прогноз погоды для Нью-Йорка, США на период с 2023-08-10 по 2023-08-12 в Фаренгейтах с учетом осадков.",
+      "Какой будет прогноз погоды в Токио, Япония с 2023-11-01 по 2023-11-03 в милях в час без данных об осадках?"
+    ]
+  },
+  "order_status_check": {
+    "when_to_use": "Use this tool to retrieve the current status of a specific order when the user provides the order ID and the product name.",
+    "examples_en": [
+      "Can you tell me where my order #12345 is?",
+      "I need to check the status of the blue sneakers I bought last week.",
+      "What is the current delivery status for order 98765 regarding the laptop?"
+    ],
+    "examples_ru": [
+      "Проверьте статус моего заказа №12345.",
+      "Где сейчас находится мой заказ с кроссовками?",
+      "Какой статус у заказа 98765 по ноутбуку?"
+    ]
+  },
+  "concat_strings": {
+    "when_to_use": "Use this tool to join multiple text fragments into a single continuous string, optionally inserting a specified separator between each fragment.",
+    "examples_en": [
+      "Combine these three words into one sentence with spaces in between.",
+      "Join the list of file names using a comma and a space as the delimiter.",
+      "Merge all the address parts into a single line separated by hyphens."
+    ],
+    "examples_ru": [
+      "Объедини эти три слова в одну строку, разделяя их пробелами.",
+      "Соедини список элементов через запятую и пробел.",
+      "Склей все части адреса в одну строку, используя дефис как разделитель."
+    ]
+  },
+  "get_service_id__v6": {
+    "when_to_use": "Use this tool to retrieve the unique service identifier for a specific service type (such as cleaning or ironing) when the user specifies the service category and quantity.",
+    "examples_en": [
+      "I need to book a cleaning service for 2 units.",
+      "What is the ID for ironing services if I want 5 units?",
+      "Please get the service ID for cleaning with a quantity of 1."
+    ],
+    "examples_ru": [
+      "Мне нужно заказать услугу уборки на 2 единицы.",
+      "Какой ID у услуги глажки, если нужно 5 единиц?",
+      "Получите ID услуги для уборки с количеством 1."
+    ]
+  },
+  "user_authentication_login": {
+    "when_to_use": "Use this tool to authenticate a user by verifying their username and password to obtain an access token, optionally configuring session persistence and captcha thresholds.",
+    "examples_en": [
+      "Log me in with my username and password.",
+      "Authenticate the user and keep the session active for a long time.",
+      "Try to sign in, but show a captcha after three failed attempts."
+    ],
+    "examples_ru": [
+      "Войдите в систему, используя имя пользователя и пароль.",
+      "Аутентифицируйте пользователя и сохраните сессию на длительный срок.",
+      "Попытайтесь выполнить вход, но покажите капчу после трех неудачных попыток."
+    ]
+  },
+  "view_service_provider_profile": {
+    "when_to_use": "Use this tool to retrieve and display the detailed profile information of a specific service provider when their unique professional ID is known.",
+    "examples_en": [
+      "Show me the profile for professional ID 12345.",
+      "I need to see the details for the service provider with ID 98765.",
+      "Look up the profile associated with professional ID 54321."
+    ],
+    "examples_ru": [
+      "Покажи профиль специалиста с ID 12345.",
+      "Мне нужно увидеть детали профиля поставщика услуг с ID 98765.",
+      "Найди профиль, связанный с профессиональным ID 54321."
+    ]
+  },
+  "user_authentication_login__v2": {
+    "when_to_use": "Use this tool to authenticate a user by providing their username and password, optionally including a remember-me flag, login attempt count, and a two-factor authentication security token if required.",
+    "examples_en": [
+      "I need to log in to my account with my username and password.",
+      "Please authenticate me and keep me logged in even if I close the browser.",
+      "Log me in using my credentials and the two-factor authentication code sent to my phone."
+    ],
+    "examples_ru": [
+      "Мне нужно войти в систему, используя имя пользователя и пароль.",
+      "Выполните аутентификацию пользователя и сохраните сессию для последующих входов.",
+      "Войдите в аккаунт, указав имя пользователя, пароль и код двухфакторной аутентификации."
+    ]
+  },
+  "Payment_1_RequestPayment": {
+    "when_to_use": "Use this tool to request a specific monetary amount from a designated contact or account, with the option to keep the transaction private.",
+    "examples_en": [
+      "I need to ask John for $50 for dinner.",
+      "Send a payment request for 20 dollars to my roommate but keep it private.",
+      "Request 100 dollars from the event organizer for the ticket fee."
+    ],
+    "examples_ru": [
+      "Попроси у Алексея 30 долларов за обед.",
+      "Запроси 15 долларов у подруги, но сделай транзакцию приватной.",
+      "Отправь запрос на оплату 50 долларов поставщику услуг."
+    ]
+  },
+  "get_service_providers__v3": {
+    "when_to_use": "Use this tool to search for service providers by filtering on criteria such as location, service type, availability dates, ratings, age, and specific service attributes like pet-friendliness or cleaning scope.",
+    "examples_en": [
+      "Find me highly rated cleaners in Bangkok who are available for pet-friendly homes starting next Monday.",
+      "I need an office cleaning service provider in Chiang Mai with no quality issues and a rating of at least 4 stars.",
+      "Search for subscription-based ironing services in the Sukhumvit district that are offered by professionals in Group A."
+    ],
+    "examples_ru": [
+      "Найдите уборщиков с высоким рейтингом в Бангкоке, которые готовы работать с животными и доступны начиная со следующего понедельника.",
+      "Мне нужен поставщик услуг по уборке офисов в Чиангмае без записей о проблемах с качеством и рейтингом не ниже 4 звезд.",
+      "Ищите поставщиков услуг по глажке по подписке в районе Сукхумвит, относящихся к группе профессионалов А."
+    ]
+  },
+  "Payment_1_MakePayment": {
+    "when_to_use": "Use this tool to send a specific amount of money to a contact via a selected payment method, with an option to keep the transaction private.",
+    "examples_en": [
+      "Send $50 to my friend John using my debit card.",
+      "I need to pay Sarah $200 from my app balance, but please keep it private.",
+      "Transfer 100 euros to user_123 using my credit card."
+    ],
+    "examples_ru": [
+      "Отправь 50 долларов другу Джону с моей дебетовой карты.",
+      "Переведи Саре 200 долларов с баланса приложения, но сделай перевод приватным.",
+      "Переведи 100 евро пользователю user_123 с моей кредитной карты."
+    ]
+  },
+  "Restaurants_2_FindRestaurants": {
+    "when_to_use": "Use this tool to search for restaurants by specifying their location, cuisine type, and optional preferences such as price range, vegetarian options, or outdoor seating.",
+    "examples_en": [
+      "Find a Mexican restaurant in Austin, TX that is moderately priced and has outdoor seating.",
+      "I need a seafood place in New York, NY with vegetarian options and a cheap price range.",
+      "Search for ultra high-end European bistros in Chicago, IL."
+    ],
+    "examples_ru": [
+      "Найди мексиканский ресторан в Сан-Франциско, Калифорния, с умеренными ценами и возможностью сидеть на улице.",
+      "Мне нужен ресторан с морепродуктами в Нью-Йорке, где есть вегетарианские опции и низкие цены.",
+      "Найди стейкхаус в Лос-Анджелесе, Калифорния, с высоким уровнем цен."
+    ]
+  },
+  "default_function": {
+    "when_to_use": "Use this tool as a fallback mechanism when a specific API endpoint or function for a requested action is not available, allowing for generic CRUD operations with optional logging and timeout settings.",
+    "examples_en": [
+      "I need to create a new record but don't know the specific endpoint, so please handle it with the default function.",
+      "Please perform a read operation using the default handler and enable verbose logging to see what happens.",
+      "Try to update the user profile using the generic function with a 10-second timeout."
+    ],
+    "examples_ru": [
+      "Мне нужно создать запись, но конкретного эндпоинта нет, поэтому используйте функцию по умолчанию.",
+      "Выполните операцию чтения через стандартную функцию с включенным подробным логированием.",
+      "Пожалуйста, обновите данные пользователя, используя общий обработчик с таймаутом 5 секунд."
+    ]
+  },
+  "Restaurants_2_ReserveRestaurant": {
+    "when_to_use": "Use this tool to book a dining table at a specific restaurant by providing the restaurant name, location, date, time, and party size.",
+    "examples_en": [
+      "I'd like to make a reservation at Olive Garden in Berkeley, CA for two people on 2023-12-25 at 19:00.",
+      "Please book a table for four at The French Laundry in Yountville, CA for tomorrow at 20:30.",
+      "Can you reserve a spot for one person at Joe's Pizza in New York, NY for today at 18:00?"
+    ],
+    "examples_ru": [
+      "Хочу забронировать столик в ресторане Olive Garden в Беркли, Калифорния на 25 декабря 2023 года на 19:00 на два человека.",
+      "Пожалуйста, забронируйте стол на четверых в The French Laundry в Яунтвилле, Калифорния на завтра в 20:30.",
+      "Можно забронировать место на одного человека в Joe's Pizza в Нью-Йорке на сегодня в 18:00?"
+    ]
+  },
+  "dartfx_help": {
+    "when_to_use": "Use this tool when a user asks for guidance, explanations, or step-by-step instructions on how to use specific features or concepts within the DartFX application.",
+    "examples_en": [
+      "How do I perform a chart analysis in DartFX?",
+      "Can you explain the trade execution process with detailed examples?",
+      "I need help understanding the basics of DartFX trading."
+    ],
+    "examples_ru": [
+      "Как выполнить анализ графика в DartFX?",
+      "Объясни процесс исполнения сделок с подробными примерами.",
+      "Мне нужна помощь в понимании основ торговли в DartFX."
+    ]
+  },
+  "list_servers": {
+    "when_to_use": "Use this tool to retrieve a list of servers in a specific environment, optionally filtering by server type such as postgres, rds, or graphql.",
+    "examples_en": [
+      "Show me all the servers in the system.",
+      "List only the PostgreSQL servers.",
+      "I need a list of all RDS instances."
+    ],
+    "examples_ru": [
+      "Покажи список всех серверов.",
+      "Выведи только серверы PostgreSQL.",
+      "Мне нужен список всех инстансов RDS."
+    ]
+  },
+  "add_postgres_server": {
+    "when_to_use": "Use this tool to register a new PostgreSQL database server connection by providing its network details and authentication credentials for future database operations.",
+    "examples_en": [
+      "I need to connect to our main production database server.",
+      "Please add a new PostgreSQL instance with the host 192.168.1.50 and port 5432.",
+      "Set up a connection for the staging database using the provided credentials."
+    ],
+    "examples_ru": [
+      "Добавьте новый сервер PostgreSQL для подключения к базе данных.",
+      "Настройте соединение с сервером по адресу 10.0.0.5 и порту 5432.",
+      "Зарегистрируйте новую конфигурацию базы данных с указанными учетными данными."
+    ]
+  },
+  "add_mtnards_server": {
+    "when_to_use": "Use this tool to register a new MTNA Rich Data Services server in the system configuration by providing its nickname, host address, and API key.",
+    "examples_en": [
+      "I need to add a new MTNA server to my environment with the nickname 'prod-rds', host 'mta.example.com', and API key 'abc123'.",
+      "Please configure the system to recognize a new RDS server located at 192.168.1.50, call it 'local-test', and use key 'xyz789'.",
+      "Add the following MTNA server details: nickname 'dev-server', host 'dev.mtna.net', api key 'dev-key-001'."
+    ],
+    "examples_ru": [
+      "Добавьте новый сервер MTNA с именем 'prod-rds', адресом 'mta.example.com' и ключом API 'abc123'.",
+      "Настройте систему для работы с новым сервером RDS по адресу 192.168.1.50, назовите его 'local-test' и используйте ключ 'xyz789'.",
+      "Добавьте сервер MTNA: имя 'dev-server', хост 'dev.mtna.net', ключ API 'dev-key-001'."
+    ]
+  },
+  "get_headway": {
+    "when_to_use": "Use this tool to calculate the curvilinear distance from the front of the ego vehicle to the nearest leading object based on vehicle state, lane data, and 3D perception bounding boxes.",
+    "examples_en": [
+      "What is the current headway to the vehicle directly in front of us?",
+      "Calculate the distance to the closest obstacle using the latest perception data and lane information.",
+      "Determine the gap between our car and the leading object in the current lane."
+    ],
+    "examples_ru": [
+      "Каково текущее расстояние до ближайшего объекта впереди?",
+      "Рассчитайте дистанцию до ближайшего препятствия на основе данных восприятия и информации о полосе.",
+      "Определите зазор между нашим автомобилем и ведущим объектом в текущей полосе."
+    ]
+  },
+  "get_time_to_collision": {
+    "when_to_use": "Use this tool to calculate the time remaining until a collision occurs between the ego vehicle and a leading object based on their current kinematic states and relative distance.",
+    "examples_en": [
+      "How much time do we have before hitting the car in front?",
+      "Calculate the time to collision given our speed and the lead vehicle's acceleration.",
+      "Determine the seconds until impact with the leading object."
+    ],
+    "examples_ru": [
+      "Сколько времени осталось до столкновения с автомобилем впереди?",
+      "Рассчитайте время до столкновения, учитывая нашу скорость и ускорение ведущего объекта.",
+      "Определите количество секунд до удара о ведущий объект."
+    ]
+  },
+  "type_of_food": {
+    "when_to_use": "Use this tool to classify a specific food item into one of the predefined categories such as fruit, vegetable, meat, dairy, or grain based on its general characteristics.",
+    "examples_en": [
+      "What category does an apple belong to?",
+      "Is chicken considered a meat or a vegetable?",
+      "Classify cheddar cheese into the correct food group."
+    ],
+    "examples_ru": [
+      "К какой категории относится яблоко?",
+      "Относится ли курица к мясу или овощам?",
+      "Классифицируйте сыр чеддер по правильной пищевой группе."
+    ]
+  },
+  "reviews_food": {
+    "when_to_use": "Use this tool to submit a written review and a star rating (1-5) for a specific food item.",
+    "examples_en": [
+      "I want to leave a 5-star review saying the pasta was delicious.",
+      "Please record my feedback: the soup was too salty, giving it 2 stars.",
+      "Submit a review for the burger with 4 stars and a comment about the freshness."
+    ],
+    "examples_ru": [
+      "Хочу оставить отзыв на 5 звезд: паста была восхитительной.",
+      "Зафиксируй мой отзыв: суп был слишком соленым, ставлю 2 звезды.",
+      "Оставить отзыв о бургере с оценкой 4 звезды и комментарием о свежести."
+    ]
+  },
+  "get_time_headway": {
+    "when_to_use": "Use this tool to calculate the time headway for the ego vehicle relative to the closest leading object by providing vehicle dynamics, lane geometry, and object perception data.",
+    "examples_en": [
+      "Calculate the time headway for the current lane given the ego vehicle's speed and the detected obstacles.",
+      "Determine how long it will take for the car to reach the nearest object ahead using the provided 3D bounding boxes and lane curvature.",
+      "Compute the time headway based on the ego vehicle's position, velocity, and the acceleration of surrounding objects."
+    ],
+    "examples_ru": [
+      "Рассчитайте временной интервал до ближайшего объекта впереди, используя данные о скорости автомобиля и геометрии полосы.",
+      "Определите время, необходимое для достижения ближайшего объекта, на основе 3D-границ и кривизны дороги.",
+      "Вычислите временной интервал, учитывая текущую позицию, скорость автомобиля и ускорение окружающих объектов."
+    ]
+  },
+  "uber_eat_order__v2": {
+    "when_to_use": "Use this tool to place a food delivery order on Uber Eats by specifying the restaurant ID, the specific items with their quantities, and any optional delivery instructions.",
+    "examples_en": [
+      "I want to order two large pizzas and three sodas from Pizza Hut.",
+      "Please place an order for a chicken burger from McDonald's and add a note to leave it at the door.",
+      "Order one sushi roll and two drinks from the Japanese restaurant with ID 12345."
+    ],
+    "examples_ru": [
+      "Я хочу заказать две большие пиццы и три колы из Pizza Hut.",
+      "Пожалуйста, оформите заказ на бургер с курицей в McDonald's и добавьте заметку оставить у двери.",
+      "Закажите один ролл суши и два напитка из японского ресторана с ID 12345."
+    ]
+  },
+  "list_events": {
+    "when_to_use": "Use this tool to retrieve a list of events occurring within a specific time range defined by ISO-8601 start and end timestamps.",
+    "examples_en": [
+      "Show me all events scheduled for next Monday.",
+      "I need a list of meetings between January 1st and January 3rd, 2023.",
+      "What events are happening from 9 AM to 5 PM today?"
+    ],
+    "examples_ru": [
+      "Покажи все события, запланированные на следующий понедельник.",
+      "Мне нужен список встреч с 1 января по 3 января 2023 года.",
+      "Какие события происходят с 9 утра до 5 вечера сегодня?"
+    ]
+  },
+  "reschedule__v2": {
+    "when_to_use": "Use this tool to change the scheduled date and time of an existing event, ensuring the new time is specified in ISO-8601 format along with the correct timezone identifier.",
+    "examples_en": [
+      "Can you move my meeting to next Tuesday at 3 PM New York time?",
+      "I need to reschedule the conference call to 10:00 AM in London timezone.",
+      "Please change the event time to 2023-11-15T14:30:00 in Asia/Tokyo."
+    ],
+    "examples_ru": [
+      "Перенеси мою встречу на вторник в 15:00 по нью-йоркскому времени.",
+      "Мне нужно перенести созвон на 10:00 утра по лондонскому времени.",
+      "Пожалуйста, измените время события на 2023-11-15T14:30:00 в часовом поясе Asia/Tokyo."
+    ]
+  },
+  "Events_3_FindEvents": {
+    "when_to_use": "Use this tool to search for cultural events like music concerts or theater plays in a specific city on a given date.",
+    "examples_en": [
+      "What music concerts are happening in New York, NY on 2023-12-25?",
+      "Find any theater plays in Berkeley, CA for today.",
+      "Are there any cultural events in Chicago, IL on 2024-01-15?"
+    ],
+    "examples_ru": [
+      "Какие музыкальные концерты проходят в Нью-Йорке, штат Нью-Йорк, 25 декабря 2023 года?",
+      "Найди театральные постановки в Беркли, Калифорния на сегодня.",
+      "Есть ли культурные мероприятия в Чикаго, Иллинойс, 15 января 2024 года?"
+    ]
+  },
+  "get_law_categories": {
+    "when_to_use": "Use this tool to retrieve a list of legal categories for a specific type of law in a given country, optionally filtering by a specific category like 'business'.",
+    "examples_en": [
+      "What are the main categories of criminal law in the United States?",
+      "Show me the legal categories for corporate law in Germany.",
+      "List the subcategories of tax law in Canada."
+    ],
+    "examples_ru": [
+      "Какие существуют категории уголовного права в США?",
+      "Покажи категории права для корпоративного права в Германии.",
+      "Список подкатегорий налогового права в Канаде."
+    ]
+  },
+  "Events_3_BuyEventTickets": {
+    "when_to_use": "Use this tool to purchase tickets for a specific cultural event, such as a concert or play, by providing the event name, number of tickets, date, and city.",
+    "examples_en": [
+      "I want to buy 2 tickets for the Beatles tribute show in New York, NY on 05/15/2024.",
+      "Please reserve 4 seats for the Broadway musical 'Hamilton' in Berkeley, CA for June 10, 2024.",
+      "Buy me a ticket for the jazz festival in Austin, TX happening on 07/20/2024."
+    ],
+    "examples_ru": [
+      "Купи 2 билета на концерт группы 'Кино' в Москве, Россия на 15/05/2024.",
+      "Забронируй 4 места на спектакль 'Гамлет' в Санкт-Петербурге, Россия на 10/06/2024.",
+      "Мне нужно купить билет на джазовый фестиваль в Сочи, Россия на 20/07/2024."
+    ]
+  },
+  "Payment_1_RequestPayment__v2": {
+    "when_to_use": "Use this tool to initiate a payment request to a specific contact or account for a defined dollar amount, with an option to set the transaction visibility as private or public.",
+    "examples_en": [
+      "Send a payment request for $50 to John Doe and keep it private.",
+      "I need to request $100 from my friend Alice, make sure it's visible to everyone.",
+      "Request $25 from the account 'CoffeeShop' but do not make it public."
+    ],
+    "examples_ru": [
+      "Запроси оплату в размере 50 долларов у Джона Доу и сделай её приватной.",
+      "Мне нужно запросить 100 долларов у моей подруги Алисы, убедитесь, что это видно всем.",
+      "Запроси 25 долларов у аккаунта 'CoffeeShop', но не делайте это публичным."
+    ]
+  },
+  "get_social_trends": {
+    "when_to_use": "Use this tool to retrieve currently trending topics within a specific category and optional geographic region.",
+    "examples_en": [
+      "What are the top trending topics in technology right now?",
+      "Show me the latest social media trends in Europe for the sports category.",
+      "I want to see what is trending globally in the entertainment sector."
+    ],
+    "examples_ru": [
+      "Какие темы сейчас в тренде в категории технологии?",
+      "Покажи последние социальные тренды в Европе для категории спорт.",
+      "Что сейчас популярно в мире в сфере развлечений?"
+    ]
+  },
+  "calculate_taxi_fare": {
+    "when_to_use": "Use this tool to estimate the cost of a taxi ride based on the travel distance, any waiting time, and potential surge pricing conditions.",
+    "examples_en": [
+      "How much would a 10-mile taxi ride cost if there is no surge pricing?",
+      "Calculate the fare for a trip that is 5 miles long with 10 minutes of waiting time.",
+      "What is the estimated taxi price for a 20-mile journey during a surge period?"
+    ],
+    "examples_ru": [
+      "Сколько будет стоить поездка на такси на 10 миль без наценки?",
+      "Рассчитайте стоимость поездки на 5 миль с 10 минутами ожидания.",
+      "Какова примерная цена такси на 20 миль в период повышенного спроса?"
+    ]
+  },
+  "Payment_1_MakePayment__v2": {
+    "when_to_use": "Use this tool to transfer a specific amount of money from a user's selected payment source to a designated receiver, with an option to set the transaction visibility.",
+    "examples_en": [
+      "Send $50 from my debit card to John Doe.",
+      "Transfer $200 using my app balance to the account ending in 1234, but keep it private.",
+      "Pay $15.99 to Sarah using my credit card."
+    ],
+    "examples_ru": [
+      "Отправь 50 долларов с моей дебетовой карты Джону Доу.",
+      "Переведи 200 долларов с баланса приложения на счет, заканчивающийся на 1234, сделай перевод приватным.",
+      "Оплати 15.99 долларов Саре с моей кредитной карты."
+    ]
+  },
+  "sentiment_analysis": {
+    "when_to_use": "Use this tool to determine the emotional tone or sentiment of a provided text, supporting multiple languages and allowing the selection of a specific analysis model.",
+    "examples_en": [
+      "Is the review for this product positive or negative?",
+      "Analyze the sentiment of this customer feedback in French.",
+      "Determine if the tweet expresses anger or joy."
+    ],
+    "examples_ru": [
+      "Определите, положительный или отрицательный тон у этого текста.",
+      "Проанализируйте настроение в этом отзыве на немецком языке.",
+      "Нужно понять, выражает ли это сообщение гнев или радость."
+    ]
+  },
+  "get_genetic_traits": {
+    "when_to_use": "Use this tool to retrieve the dominant and recessive genetic traits associated with a specific species.",
+    "examples_en": [
+      "What are the dominant and recessive traits for cats?",
+      "I need to know the genetic traits for dogs.",
+      "Can you tell me the genetics of rabbits?"
+    ],
+    "examples_ru": [
+      "Какие доминантные и рецессивные признаки у кошек?",
+      "Мне нужны генетические признаки для собак.",
+      "Какова генетика кроликов?"
+    ]
+  },
+  "museum_data_get_visit_stats": {
+    "when_to_use": "Use this tool to retrieve historical visitation statistics for museums in a specific city, optionally filtered by a particular year and month.",
+    "examples_en": [
+      "How many people visited museums in Paris in 2022?",
+      "Get the museum attendance numbers for London in January 2023.",
+      "I need the yearly museum visit stats for Berlin for 2021."
+    ],
+    "examples_ru": [
+      "Сколько людей посетили музеи в Париже в 2022 году?",
+      "Получите статистику посещений музеев в Лондоне за январь 2023 года.",
+      "Мне нужны годовые данные о посещаемости музеев в Берлине за 2021 год."
+    ]
+  },
+  "investment_calculator_calculate_return": {
+    "when_to_use": "Use this tool to compute the projected return on an investment based on the initial amount, annual rate of return, and investment duration in years.",
+    "examples_en": [
+      "What will my investment grow to if I put $10,000 in at 5% interest for 10 years?",
+      "Calculate the final value of a $50,000 investment with an 8% annual return over 15 years.",
+      "How much will I have after investing $1,000 at a 3% rate for 20 years?"
+    ],
+    "examples_ru": [
+      "Сколько будет стоить мой инвестиционный портфель через 10 лет, если я вложу 10000 долларов под 5% годовых?",
+      "Рассчитайте итоговую сумму вклада в размере 50000 долларов с доходностью 8% годовых на срок 15 лет.",
+      "Какова будет прибыль от инвестиции в 1000 долларов под 3% годовых через 20 лет?"
+    ]
+  },
+  "calculate_vector_angle": {
+    "when_to_use": "Use this tool to compute the angle of a 2D vector given its X and Y components, with an option to specify whether the result should be returned in degrees or radians.",
+    "examples_en": [
+      "What is the angle of a vector with components 3 and 4 in degrees?",
+      "Calculate the direction of a vector (1, -1) in radians.",
+      "Find the angle for a vector with X=0 and Y=5, expressed in degrees."
+    ],
+    "examples_ru": [
+      "Какой угол образует вектор с компонентами 3 и 4 в градусах?",
+      "Вычислите направление вектора (1, -1) в радианах.",
+      "Найдите угол для вектора с X=0 и Y=5, выраженное в градусах."
+    ]
+  },
+  "calculate_wave_amplitude": {
+    "when_to_use": "Use this tool to calculate the amplitude of an electromagnetic wave when provided with its maximum electric field strength, and optionally its frequency and the speed of light.",
+    "examples_en": [
+      "What is the amplitude of an electromagnetic wave with a maximum electric field strength of 100 V/m?",
+      "Calculate the wave amplitude for a signal with a max electric field of 50 V/m and a frequency of 100 Hz.",
+      "Determine the amplitude given a maximum electric field strength of 200 V/m, using a frequency of 1 Hz."
+    ],
+    "examples_ru": [
+      "Вычислите амплитуду электромагнитной волны при максимальной напряженности электрического поля 100 В/м.",
+      "Рассчитайте амплитуду волны с максимальной напряженностью поля 50 В/м и частотой 100 Гц.",
+      "Найдите амплитуду, если максимальная напряженность электрического поля составляет 200 В/м."
+    ]
+  },
+  "calculate_biodiversity_index": {
+    "when_to_use": "Use this tool to compute the biodiversity index for a specific biome by providing its species richness, species evenness, and region type.",
+    "examples_en": [
+      "What is the biodiversity index for the Tropical Rainforest if there are 50 species and an evenness of 0.8?",
+      "Calculate the biodiversity score for the Desert biome with 10 species and an evenness of 0.5.",
+      "I need the biodiversity index for the Ocean region, assuming 100 species and an evenness of 0.9."
+    ],
+    "examples_ru": [
+      "Рассчитайте индекс биоразнообразия для Тропического леса, если количество видов 50, а равномерность 0.8.",
+      "Вычислите индекс биоразнообразия для пустыни с 10 видами и равномерностью 0.5.",
+      "Мне нужен индекс биоразнообразия для океана, предполагая 100 видов и равномерность 0.9."
+    ]
+  },
+  "create_Recommender_Model": {
+    "when_to_use": "Use this tool to generate a recommendation model by providing user-item rating data and selecting a specific algorithm type such as collaborative, content-based, or hybrid filtering.",
+    "examples_en": [
+      "Build a recommendation engine using collaborative filtering on the provided user ratings dataset.",
+      "Create a hybrid recommendation model with matrix factorization enabled for the given user data.",
+      "Generate a content-based filtering model to recommend items based on user preferences."
+    ],
+    "examples_ru": [
+      "Создайте рекомендательную модель, используя алгоритм коллаборативной фильтрации для предоставленных данных о рейтингах пользователей.",
+      "Сгенерируйте гибридную рекомендательную модель с включенной матричной факторизацией на основе данных пользователей.",
+      "Постройте модель контентной фильтрации для рекомендаций товаров на основе предпочтений пользователей."
+    ]
+  },
+  "lawsuit_settlement_estimate": {
+    "when_to_use": "Use this tool to calculate an estimated monetary settlement for a lawsuit based on the specific incident type, the claimed damage amount, and the defendant's available assets.",
+    "examples_en": [
+      "What is the likely settlement value for a car accident where I suffered $50,000 in damages and the other driver has $100,000 in assets?",
+      "Estimate the lawsuit settlement for a workplace injury with $200,000 in damages against a company with $5 million in assets.",
+      "I need a rough estimate for a property damage claim of $10,000 where the defendant only has $5,000 in assets."
+    ],
+    "examples_ru": [
+      "Оцените примерную сумму урегулирования иска о ДТП с ущербом в 50 000 долларов, если у ответчика есть активы на 100 000 долларов.",
+      "Рассчитайте примерное урегулирование судебного иска по факту производственной травмы с ущербом 200 000 долларов против компании с активами 5 миллионов долларов.",
+      "Мне нужна примерная оценка урегулирования иска о повреждении имущества на 10 000 долларов, если у ответчика всего 5 000 долларов активов."
+    ]
+  },
+  "get_historical_figure_info": {
+    "when_to_use": "Use this tool to retrieve specific biographical details such as birth date, death date, or main achievements for a named historical figure, optionally filtered by their associated region.",
+    "examples_en": [
+      "Who was the main achievement of Napoleon Bonaparte?",
+      "When did Marie Curie die?",
+      "Find the birth date of Cleopatra from Egypt."
+    ],
+    "examples_ru": [
+      "Какие основные достижения были у Юлия Цезаря?",
+      "Когда умер Леонардо да Винчи?",
+      "Найди дату рождения Александра Македонского."
+    ]
+  },
+  "get_instrument_info": {
+    "when_to_use": "Use this tool to retrieve specific details such as type, origin, range, or family for a given musical instrument.",
+    "examples_en": [
+      "What family does the violin belong to?",
+      "Where was the saxophone originally developed?",
+      "What is the pitch range of a standard piano?"
+    ],
+    "examples_ru": [
+      "К какому семейству относится скрипка?",
+      "Где был изобретен саксофон?",
+      "Каков диапазон звучания стандартного фортепиано?"
+    ]
+  },
+  "find_composer": {
+    "when_to_use": "Use this tool to identify the composer of a specific musical piece, optionally filtering by the year it was composed.",
+    "examples_en": [
+      "Who composed the Moonlight Sonata?",
+      "Find the composer of Symphony No. 5, composed in 1808.",
+      "I need to know who wrote Clair de Lune."
+    ],
+    "examples_ru": [
+      "Кто написал Лунную сонату?",
+      "Найди композитора Пятой симфонии, написанной в 1808 году.",
+      "Узнай, кто автор Клар де Люн."
+    ]
+  }
+}

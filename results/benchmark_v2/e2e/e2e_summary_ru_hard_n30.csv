@@ -1,0 +1,6 @@
+benchmark,spec,mode,use_adaptive,total,avg_k,accuracy,accuracy_ci95_lo,accuracy_ci95_hi,tool_accuracy,no_tool_accuracy,argument_exact_accuracy,avg_api_prompt_tokens,avg_latency_ms,errors,router_miss,llm_wrong_tool,llm_missed_call,false_tool_call,arg_mismatch,mcnemar_p_vs_first,mcnemar_p_vs_all_tools,mcnemar_p_vs_raw_bm25
+ru_hard_n30,all_tools,all_tools,False,171,30.0,0.649123,0.5789,0.7193,0.676923,0.560976,0.507692,6260.02,1281.6,0,0,35,7,18,22,1.0,1.0,0.0
+ru_hard_n30,raw|bm25:4,bm25,False,171,4.0,0.356725,0.2865,0.4327,0.238462,0.731707,0.207692,1063.01,1507.4,0,91,7,1,11,4,1.0,0.0,1.0
+ru_hard_n30,enriched_bi|bm25:4,bm25,False,171,4.0,0.701754,0.6316,0.7719,0.730769,0.609756,0.507692,1057.68,878.3,0,15,17,3,16,29,0.162756,0.162756,0.0
+ru_hard_n30,enriched_bi|qwen3_rerank:4,qwen3_rerank,False,171,4.0,0.725146,0.6608,0.7895,0.823077,0.414634,0.569231,1071.73,905.7,0,1,17,5,24,33,0.029449,0.029449,0.0
+ru_hard_n30,enriched_bi__qwen3_rerank__conformal:8:adaptive,enriched_bi__qwen3_rerank__conformal,True,171,1.61,0.748538,0.6842,0.807,0.761538,0.707317,0.492308,556.82,501.1,0,13,16,2,12,35,0.001514,0.001514,0.0
