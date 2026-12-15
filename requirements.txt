@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+rank-bm25
+matplotlib
+requests
+openai
+tiktoken
+tqdm
+pydantic
+datasets
+huggingface_hub
+reportlab

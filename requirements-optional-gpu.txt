@@ -1,0 +1,8 @@
+# Optional dependencies for a future semantic router based on BAAI/bge-m3.
+# Install GPU-specific torch/torchvision/torchaudio wheels separately,
+# following the current PyTorch/NVIDIA instructions for Blackwell GPUs.
+sentence-transformers
+FlagEmbedding
+torch
+torchvision
+torchaudio

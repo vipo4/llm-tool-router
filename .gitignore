@@ -1,0 +1,49 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / virtualenv / caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.cache/
+/tmp/
+
+# Raw large LLM call logs & intermediate benchmark files
+/results/**/*.jsonl
+/results/*.jsonl
+/results/benchmark_v2/e2e/*_rawbm25.csv
+/results/benchmark_v2/router_scores/
+/results/figures/
+/results/prompt_tokens.csv
+/results/router_recall.csv
+/results/tool_call_accuracy_*.csv
+
+# Legacy prototype data, drafts, and local-only notes
+/data/eval_pools.jsonl
+/data/tools_catalog.json
+/report/
+/output/
+/RW_Baril_KA.pdf
+/AGENTS.md
+/my_practice.py
+/docs/plan_nir_tool_router.md
+/nauch/article/preparation_notes.txt
+/nauch/Научное_письмо_подробный_план.md
+/scripts/build_final_docx.py
+/scripts/build_report.py
+
+# LaTeX build intermediates & runtime logs
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pid
+*.exitcode
+*.zip
