@@ -135,7 +135,7 @@ def make_fig2_recall_comparison(out_path: Path) -> None:
 
 def make_fig3_conformal(out_path: Path) -> None:
     df = pd.read_csv(RES_DIR / "conformal_risk_coverage.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(11.4, 3.75))
+    fig, axes = plt.subplots(1, 2, figsize=(11.4, 4.10))
 
     configs = [
         ("Близкие функции, англ. (N = 30)", "hard_n30", "#2563EB", "o"),
@@ -145,38 +145,43 @@ def make_fig3_conformal(out_path: Path) -> None:
 
     # Panel A: Target coverage vs Empirical test recall
     ax = axes[0]
-    ax.plot([75, 96], [75, 96], linestyle="--", color="#9CA3AF", linewidth=1.4, label="Гарантия (факт. = 1 − α)")
+    h_guar, = ax.plot([75, 96], [75, 96], linestyle="--", color="#9CA3AF", linewidth=1.4, label="Гарантия покрытия (факт. = 1 − α, панель А)")
+    cfg_handles = []
     for label, bname, col, mk in configs:
         sub = df[(df["benchmark"] == bname) & (df["catalog"] == "enriched_bi") & (df["router"] == "qwen3_rerank")].sort_values("target_coverage")
         if not sub.empty:
-            ax.plot(sub["target_coverage"] * 100, sub["empirical_recall"] * 100, color=col, marker=mk, linewidth=2.0, label=label)
+            h, = ax.plot(sub["target_coverage"] * 100, sub["empirical_recall"] * 100, color=col, marker=mk, linewidth=2.0, label=label)
+            cfg_handles.append(h)
     ax.set_title("А. Конформная калибровка: целевое и фактическое покрытие", fontsize=10.0)
     ax.set_xlabel("Целевой уровень покрытия (1 − α), %")
     ax.set_ylabel("Фактическая полнота на тесте, %")
     ax.set_xlim(74, 96.5)
     ax.set_ylim(78, 101)
     ax.grid(True, alpha=0.3)
-    ax.legend(loc="lower right", fontsize=7.8)
 
-    # Panel B: Avg k and Abstention F1 vs (1 - alpha) — full unclipped y-range up to 8.6!
+    # Panel B: Avg k and Abstention F1 vs (1 - alpha) — full unclipped y-range, zero legend overlap!
     ax = axes[1]
     ax2 = ax.twinx()
     for label, bname, col, mk in configs:
         sub = df[(df["benchmark"] == bname) & (df["catalog"] == "enriched_bi") & (df["router"] == "qwen3_rerank")].sort_values("target_coverage")
         if not sub.empty:
-            ax.plot(sub["target_coverage"] * 100, sub["avg_k"], color=col, marker=mk, linewidth=2.0, label=f"Среднее k: {label}")
+            ax.plot(sub["target_coverage"] * 100, sub["avg_k"], color=col, marker=mk, linewidth=2.0)
             ax2.plot(sub["target_coverage"] * 100, sub["abstention_f1"] * 100, color=col, linestyle=":", marker=mk, markersize=4.5, alpha=0.85)
-    ax.axhline(4.0, color="#DC2626", linestyle="--", linewidth=1.2, label="Фиксированный список (k = 4)")
+    h_fix = ax.axhline(4.0, color="#DC2626", linestyle="--", linewidth=1.2, label="Фиксированный список (k = 4, панель Б)")
+    h_dot = plt.Line2D([0], [0], color="#374151", linestyle=":", linewidth=1.8, label="Пунктир на панели Б: F-мера раннего отказа")
     ax.set_title("Б. Размер списка (сплошные) и F-мера отказа (пунктир)", fontsize=10.0)
     ax.set_xlabel("Целевой уровень покрытия (1 − α), %")
     ax.set_ylabel("Среднее число инструментов (k)")
     ax2.set_ylabel("F-мера раннего отказа, %")
-    ax.set_ylim(0.5, 9.6)
+    ax.set_ylim(0.5, 9.0)
     ax2.set_ylim(0, 95)
     ax.grid(True, alpha=0.3)
-    ax.legend(loc="upper left", fontsize=7.3, frameon=True)
 
-    fig.tight_layout(w_pad=2.2)
+    handles = cfg_handles + [h_guar, h_fix, h_dot]
+    labels = [h.get_label() for h in handles]
+    fig.legend(handles, labels, loc="lower center", ncol=3, bbox_to_anchor=(0.5, -0.02), frameon=True, fontsize=7.8)
+
+    fig.tight_layout(rect=(0, 0.13, 1, 1), w_pad=2.2)
     fig.savefig(out_path, dpi=220, bbox_inches="tight")
     plt.close(fig)
 
