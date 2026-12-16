@@ -50,16 +50,16 @@ def make_fig1_architecture(out_path: Path) -> None:
             ax.text((x1 + x2) / 2, (y1 + y2) / 2 + 0.14, label, ha="center", va="bottom", fontsize=7.8, color=color, fontweight="bold")
 
     # Offline enrichment box at bottom left
-    box(0.18, 0.20, 3.25, 0.95, "Предварительное обогащение", "Схемы + примеры запросов (рус./англ.)\nоднократно при индексации, без утечки теста", "#FEF3C7", "#D97706")
+    box(0.18, 0.20, 3.25, 0.95, "Предварительное обогащение", "Описания и примеры запросов (рус., англ.)\nоднократно при индексации, без утечки теста", "#FEF3C7", "#D97706")
 
     # Main online pipeline
-    box(0.18, 2.18, 1.65, 1.15, "Запрос $q$", "Русский / англ.\nили перефраз", "#EFF6FF", "#2563EB")
-    box(2.22, 2.18, 2.48, 1.15, "Стадия 1: Первичный отбор", "Фильтруемое слияние рангов\n(BM25 + Qwen3-Embedding-4B)\n20 кандидатов", "#ECFDF5", "#059669")
+    box(0.18, 2.18, 1.65, 1.15, "Запрос $q$", "Русский или англ.\nперефраз", "#EFF6FF", "#2563EB")
+    box(2.22, 2.18, 2.48, 1.15, "Стадия 1: Первичный отбор", "Фильтруемое слияние рангов\n(BM25 и Qwen3-Embedding-4B)\n20 кандидатов", "#ECFDF5", "#059669")
     box(5.08, 2.18, 2.24, 1.15, "Стадия 2: Переранжирование", "Qwen3-Reranker-4B или\nJina-Reranker-v3\nоценки $p(t\\mid q)$", "#F5F3FF", "#7C3AED")
     box(7.70, 2.18, 2.68, 1.15, "Конформный порог $C_\\alpha(q)$", "Калибровка $\\hat{q}$ (уровень $1-\\alpha$)\nОтбор: $1 - p(t\\mid q) \\leq \\hat{q}$", "#FFF1F2", "#E11D48")
 
     # Two outputs on bottom right
-    box(5.15, 0.20, 2.38, 0.95, "Ранний отказ ($k = 0$)", "$C_\\alpha(q) = \\varnothing$ → ответ без схем\n(0 токенов описаний функций)", "#F3F4F6", "#4B5563")
+    box(5.15, 0.20, 2.38, 0.95, "Ранний отказ ($k = 0$)", "$C_\\alpha(q) = \\varnothing$, ответ без схем\n(0 токенов описаний функций)", "#F3F4F6", "#4B5563")
     box(7.85, 0.20, 2.53, 0.95, "Вызов языковой модели", "Передача только $C_\\alpha(q)$ ($k=1..8$)\nВыбор функции и аргументов", "#DCFCE7", "#15803D")
 
     arrow(1.83, 2.75, 2.22, 2.75)
@@ -99,7 +99,7 @@ def make_fig2_recall_comparison(out_path: Path) -> None:
         sub = sub.sort_values("k")
         if not sub.empty:
             ax.plot(sub["k"], sub["recall"] * 100, linestyle=ls, color=col, marker=mk, linewidth=1.85, markersize=5.2, label=label)
-    ax.set_title("А. Межъязыковая подвыборка (рус. → англ., N = 150)")
+    ax.set_title("А. Межъязыковая подвыборка (русские запросы, N = 150)")
     ax.set_xlabel("Размер короткого списка k")
     ax.set_ylabel("Полнота отбора на k позициях, %")
     ax.set_xticks(ks)
@@ -259,14 +259,14 @@ def make_fig4_pareto_e2e(out_path: Path) -> None:
         ax.set_xscale("log")
         ax.set_xlim(380, 12000 if tag != "ru_n150" else 65000)
         ax.set_title(title, fontsize=10.0)
-        ax.set_xlabel("Средние входные токены API (лог. шкала)")
+        ax.set_xlabel("Средние входные токены модели (лог. шкала)")
         ax.grid(True, which="both", alpha=0.25)
         ax.set_ylim(28, 94)
 
     axes[0].set_ylabel("Итоговая точность решений, %")
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="lower center", ncol=3, bbox_to_anchor=(0.5, -0.12), frameon=True)
-    fig.suptitle("Парето-фронт: итоговая точность Qwen 3.6 и средние входные токены API", fontsize=10.8, fontweight="bold")
+    fig.suptitle("Парето-фронт: итоговая точность языковой модели и средние входные токены", fontsize=10.8, fontweight="bold")
     fig.tight_layout(rect=(0, 0.08, 1, 0.95))
     fig.savefig(out_path, dpi=220, bbox_inches="tight")
     plt.close(fig)
